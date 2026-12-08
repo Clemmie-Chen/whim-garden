@@ -14,3 +14,7 @@ quartz/cli/tui/dist/
 .claude/
 .wrangler
 .dev.vars
+
+# Blender source files: kept locally, never in the site branch (they bloat Quartz Syncer's local git copy)
+*.blend
+*.blend1

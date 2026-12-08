@@ -1,15 +1,13 @@
 ---
 publish: true
-description: "本课为人脸知觉方法综述的下半场（Part 2 of 2），续 Lecture 4。"
 title: Lecture 5 笔记：Cognitive Neuroscience Methods II 认知神经科学方法（二）
-created: 2026-06-03T15:56:16.277+08:00
-modified: 2026-06-03T17:18:07.635+08:00
+description: "本课为人脸知觉方法综述的下半场（Part 2 of 2），续 Lecture 4。"
 tags:
   - cog-neuro-sci
+created: 2026-06-03T15:56:16.277+08:00
+modified: 2026-11-11T18:41:16.561+08:00
 ---
-
 官方资源（Spring 2019）：
-
 - [Video(YouTube)](https://www.youtube.com/watch?v=YD7QG4G7WVg)
 - [Transcript](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/de3bbf89e8fc0153b6873491f5186a82_YD7QG4G7WVg.pdf)
 - [Lecture Notes 页面](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/lecture-notes/) 选 "Lecture 5"
@@ -18,7 +16,6 @@ tags:
 本课为人脸知觉方法综述的下半场（Part 2 of 2），续 Lecture 4。
 
 ## 大纲
-
 （Outline：Survey of Methods in Cognitive Neuroscience, & the Questions they answer, applied to face perception, Part 2 of 2）
 
 - A. 计算理论（Computational theory）
@@ -121,7 +118,7 @@ fMRI（功能性磁共振成像，functional MRI）：通过血流变化间接�
 
 优点：对正常被试可用的最佳空间分辨率；无创（noninvasive）。
 
-缺点：无法判断所测活动是否在认知/行为中起因果作用；BOLD 的生理基础不清楚（到底反映突触活动还是动作电位——spikes，即神经元发放的电脉冲）；空间分辨率最好约 1 mm（难看清皮层柱 cortical columns，即皮层中功能相近神经元构成的纵向微柱）；昂贵（> \$600/小时）；耳道与鼻窦附近磁不均匀导致的磁敏感伪影（susceptibility artifact）；噪声大；时间分辨率远不及视觉信息加工的时间尺度。
+缺点：无法判断所测活动是否在认知/行为中起因果作用；BOLD 的生理基础不清楚（到底反映突触活动还是动作电位——spikes，即神经元发放的电脉冲）；空间分辨率最好约 1 mm（难看清皮层柱 cortical columns，即皮层中功能相近神经元构成的纵向微柱）；昂贵（> $600/小时）；耳道与鼻窦附近磁不均匀导致的磁敏感伪影（susceptibility artifact）；噪声大；时间分辨率远不及视觉信息加工的时间尺度。
 
 **为什么要问"多快"**：因为我们想理解识别人脸时脑内运行的计算。有些计算是迭代的、含反复的假设检验与反馈（iterative, feedback），有些则是信息沿视觉系统从输入到输出一次性向前传递的前馈扫描（a feedforward sweep）——二者时间尺度可能很不同。fMRI 回答不了这个问题，因为它经由血流、太慢。
 
@@ -272,6 +269,6 @@ fMRI（功能性磁共振成像，functional MRI）：通过血流变化间接�
 
 ---
 
-参考文献：Yin (1969)；Thorpe et al. (1996)；Bentin et al., _J Cogn Neurosci_ (1996)；Khuvis et al., bioRxiv (2018)；Wada & Yamamoto, _J Neurol Neurosurg Psychiatry_ (2001)；Moscovitch et al. (1997)。
+参考文献：Yin (1969)；Thorpe et al. (1996)；Bentin et al., *J Cogn Neurosci* (1996)；Khuvis et al., bioRxiv (2018)；Wada & Yamamoto, *J Neurol Neurosurg Psychiatry* (2001)；Moscovitch et al. (1997)。
 
 关联：[[Week4_CogNeuroMethodsI_笔记]]、[[Week_1_Reading_Kanwisher2010_功能特异性]]、[[Week2_Reading1_Marr1982_中英对照]]。上接 Lecture 4：Methods I。

@@ -1,16 +1,16 @@
 ---
 publish: true
 title: Lecture 4 笔记：Cognitive Neuroscience Methods I 认知神经科学方法（一）
-created: 2026-06-03T14:16:00.436+08:00
-modified: 2026-06-03T20:27:25.426+08:00
 tags:
   - cog-neuro-sci
+created: 2026-06-03T14:16:00.436+08:00
+modified: 2026-06-03T20:27:25.425+08:00
 ---
-
 Claude 总结的：[Week 4-5 methodology 总览 html](https://claude.ai/public/artifacts/3465a3e7-dd52-4332-8848-ef89babf67de)
 
-官方资源（Spring 2019）：
 
+
+官方资源（Spring 2019）：
 - [Video(YouTube)](https://www.youtube.com/watch?v=vFZY--lgmHs)
 - [Transcript](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/2074ec5346ad29c4bb1bc93031eb637b_vFZY--lgmHs.pdf)
 - [Lecture Notes 页面](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/lecture-notes/) 选 "Lecture 4"
@@ -19,14 +19,12 @@ Claude 总结的：[Week 4-5 methodology 总览 html](https://claude.ai/public/a
 ## 大纲（Outline for Today: Methods in Cog Neuro 1）
 
 I. Marr 计算理论分析层（Marr Computational Theory Level of Analysis）
-
 - 案例研究：颜色视觉（Case study: Color Vision）
   - Rosa 在影像中心候诊室的 demo
   - 讨论：我们用颜色来做什么？
   - 讲解：颜色视觉中的计算难题
 
 II. 认知神经科学方法 & 它们回答的问题，应用于人脸知觉（Part 1 of 2）
-
 - A. 计算理论（Computational theory）
 - B. 行为（Behavior）
 - C. fMRI
@@ -50,7 +48,6 @@ II. 认知神经科学方法 & 它们回答的问题，应用于人脸知觉（P
 同一段视觉运动刺激可提取的输出（outputs）：有无运动（presence of motion）、有无人（presence of person）、运动方向（如 R→L）、是否在跳跃（jumping）、健康状况（health）、情绪（mood）。
 
 要理解一个过程，需回答：
-
 - 算什么、为什么算？（What is computed and why?）
 - 输入是什么？输出是什么？（What are the inputs? What are the outputs?）
 - 从输入到输出的计算难点是什么？（What are the computational challenges in getting from inputs to outputs?）
@@ -90,7 +87,6 @@ demo 内容：全班到影像中心的候诊室，该房间用特殊的单色光
 **病态问题（ill-posed / underdetermined problem）**
 
 颜色方程：L(λ) = R(λ) × I(λ)
-
 - R（reflectance，反射率）：物体的颜色属性，是要求的目标。
 - L（luminance）：到达眼睛的光，是唯一拥有的输入。
 - I（illuminant，照明光）：照在物体上的光。
@@ -110,7 +106,6 @@ demo 内容：全班到影像中心的候诊室，该房间用特殊的单色光
 **Marr 三层次应用于颜色视觉（Marr's Levels of Analysis applied to Color Vision）**
 
 I. 计算理论（Computational theory）
-
 - 提取什么信息、为什么？→ R，用于刻画物体。
 - 有哪些可用线索？→ 只有 L。
 - 推断是否病态？→ 是，因为 I 未知。
@@ -118,13 +113,11 @@ I. 计算理论（Computational theory）
 - 这一层无需任何关于心智、脑或机器的数据，仅靠思考，加上一点光学、物理、生态学（just thinking, with a little optics, physics, ecology）。
 
 II. 算法与表征（Algorithm/representation）
-
 - 系统如何做到？用了什么假设、计算、表征？能否写出代码？怎么找出答案？
 - 手段：心理物理（psychophysics）——直接问人看到了什么。
 - 行为或心理物理（含错觉 illusions）能揭示人类知觉系统为约束病态问题所用的假设。此处即：我们对 I 所作的假设，使我们能从 L 推断出 R。
 
 III. 硬件实现（Hardware implementation）
-
 - 系统如何在神经元与脑中物理实现（Lafer-Sousa et al., 2016，颜色脑区 color regions）。
 
 ⭐ 大点（Big Point）：理解心智与脑需要多个分析层次，也因此需要多种方法。
@@ -138,7 +131,6 @@ III. 硬件实现（Hardware implementation）
 案例：Jacob Hodes 在 Swarthmore 大一时的经历（面孔失认症 prosopagnosia 的体验）。
 
 人脸之所以重要：
-
 - 人脸是信息量极大的刺激，传递身份（identity）、年龄（age）、性别（sex）、情绪（mood）、族群（race）、注视方向（direction of attention），可能还有性格的某些方面（如是否可信 trustworthy）。
 - 人脸是日常生活中最频繁注视的刺激之一。
 - 人脸知觉能力对祖先的生存很可能重要。
@@ -163,7 +155,6 @@ III. 硬件实现（Hardware implementation）
 原因：同一个人（或物体）随位置、距离/大小、视角、光照、表情、发型变化，投出无穷多张不同图像（infinitely many different images）；而我们仍能跨这些变化识别个体。
 
 两种候选：
-
 - 记住大量模板（memorize lots of templates）？
 - 提取一个"不变"表征（extract an "invariant" representation，如眼距）？
 
@@ -201,13 +192,11 @@ III. 硬件实现（Hardware implementation）
 **行为方法的优缺点（Strengths and Weaknesses of Behavioral Methods）**
 
 优点：
-
 1. 善于刻画内部表征（至少定性）。
 2. 善于分离不同的心理现象（如人脸 vs 物体加工）。
 3. 便宜。
 
 缺点：
-
 1. 与脑无直接关联（除非补充其它信息）。
 2. 数据稀疏：只有加工最后阶段的输出，但我们想刻画整条加工链的每一阶段。
 
@@ -283,7 +272,7 @@ BOLD（血氧水平依赖，blood oxygenation level dependent）信号链：
 
 ---
 
-参考文献：Marr (1982)；Melin (2017)；Jenkins et al., _Cognition_ (2011)；Yin (1969)；Lafer-Sousa et al. (2016)。
+参考文献：Marr (1982)；Melin (2017)；Jenkins et al., *Cognition* (2011)；Yin (1969)；Lafer-Sousa et al. (2016)。
 
 关联：[[Week2_Reading1_Marr1982_中英对照]]、[[Week_1_Reading_Kanwisher2010_功能特异性]]。
 下接 Lecture 5：Methods II。

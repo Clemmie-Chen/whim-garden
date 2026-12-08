@@ -1,0 +1,29 @@
+# Clemmie Chen
+
+> Clemmie Chen 的个人数字花园：读书、写作、学习笔记，以及自己做的小工具。内容以中文为主，夹杂英文。
+
+## How I do（自己做的工具和教程）
+
+- [上海言话：给上海话注音](https://clemmiechen.cc/how-i-do/上海言话：给上海话注音): 输入文字，得到上海话注音。注音规则是一套给拼音使用者看的沪拼。
+- [Shanghai Mahjong: 给外国朋友的一页上海麻将入门](https://clemmiechen.cc/how-i-do/shanghai-mahjong：给外国朋友的一页上海麻将入门): 一个可以边滚边玩的网页，让没碰过麻将的外国朋友看完就能上桌打上海敲麻。
+- [home-rentor: 找房比房小工具](https://clemmiechen.cc/how-i-do/home-rentor：把看房决策浓缩进一张图): 把通勤、位置、价格、性价比收进一张图，帮你比较候选房源。
+- [How I build this garden: Obsidian + Quartz 教程](https://clemmiechen.cc/how-i-do/how-i-build-this-garden-––-obsidian-quartz-guide): 在 Obsidian 里写笔记，标记一下就自动发布到自己的域名，私人笔记不外泄。
+- [给 Mac 原生字典加资源的教程整理](https://clemmiechen.cc/how-i-do/给mac原生字典加资源的有效教程整理): 给 macOS「词典」App 添加词典资源的有效教程。
+
+## What I write（文章）
+
+- [Clarence Thomas：为什么黑人会成为右派保守民族主义者](https://clemmiechen.cc/what-i-write/clarence-thomas｜为什么黑人会成为右派保守民族主义者)
+- [现代性的哲学话语——读书笔记](https://clemmiechen.cc/what-i-write/现代性的哲学话语：从黑格尔到哈贝马斯——读《现代性的哲学话语》): 哈贝马斯《现代性的哲学话语》（1985）读书笔记。
+
+## What I read（读书笔记）
+
+- [后现代状况｜Lyotard](https://clemmiechen.cc/what-i-read/后现代状况｜lyotard): 后现代=对元叙事的怀疑。
+
+## What I learn（课程笔记）
+
+- [The Human Brain (MIT 9.13)](https://clemmiechen.cc/what-i-learn/the-human-brain-(mit-9.13)/): MIT 9.13 认知神经科学课程的讲课笔记和文献阅读笔记（中英对照）。
+
+## Optional
+
+- [RSS](https://clemmiechen.cc/index.xml)
+- [Sitemap](https://clemmiechen.cc/sitemap.xml)

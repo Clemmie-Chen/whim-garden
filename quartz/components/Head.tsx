@@ -1,15 +1,10 @@
 import { i18n } from "../i18n"
-import {
-  FullSlug,
-  getFileExtension,
-  joinSegments,
-  pathToRoot,
-  simplifySlug,
-} from "../util/path"
+import { FullSlug, getFileExtension, joinSegments, pathToRoot, simplifySlug } from "../util/path"
 import { CSSResourceToStyleElement, JSResourceToScriptElement } from "../util/resources"
 import { googleFontHref, googleFontSubsetHref } from "../util/theme"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { unescapeHTML } from "../util/escape"
+import { detectLang } from "./renderPage"
 import { CustomOgImagesEmitterName } from "../../.quartz/plugins"
 export default (() => {
   const Head: QuartzComponent = ({
@@ -45,6 +40,36 @@ export default (() => {
     )
     const ogImageDefaultPath = `https://${cfg.baseUrl}/static/og-image.png`
 
+    // structured data so search engines and AI answers can attribute pages to the author
+    const slug = fileData.slug ?? ""
+    const isArticle = slug !== "404" && !slug.endsWith("index") && !slug.startsWith("tags/")
+    const siteUrl = `https://${cfg.baseUrl}/`
+    const author = { "@type": "Person", name: cfg.pageTitle, url: siteUrl }
+    const jsonLd = isArticle
+      ? {
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          headline: fileData.frontmatter?.title,
+          description,
+          url: socialUrl,
+          mainEntityOfPage: socialUrl,
+          inLanguage: fileData.frontmatter?.lang ?? detectLang(fileData.text) ?? cfg.locale,
+          author,
+          datePublished: fileData.dates?.created?.toISOString(),
+          dateModified: fileData.dates?.modified?.toISOString(),
+          keywords: fileData.frontmatter?.tags,
+        }
+      : slug === "index"
+        ? {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            name: cfg.pageTitle,
+            url: siteUrl,
+            description,
+            author,
+          }
+        : null
+
     const coreStylesheet = css[0]?.content
     const coreScript = js.find(
       (r) => r.loadTime === "beforeDOMReady" && r.contentType === "external",
@@ -73,7 +98,7 @@ export default (() => {
 
         <meta name="og:site_name" content={cfg.pageTitle}></meta>
         <meta property="og:title" content={title} />
-        <meta property="og:type" content="website" />
+        <meta property="og:type" content={isArticle ? "article" : "website"} />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={title} />
         <meta name="twitter:description" content={description} />
@@ -104,6 +129,12 @@ export default (() => {
         <link rel="icon" href={iconPath} />
         <meta name="description" content={description} />
         <meta name="generator" content="Quartz" />
+        {jsonLd && (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+          />
+        )}
 
         {css.map((resource) => CSSResourceToStyleElement(resource, true))}
         {js

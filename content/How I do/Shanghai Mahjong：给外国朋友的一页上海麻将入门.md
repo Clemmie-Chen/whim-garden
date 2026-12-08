@@ -1,5 +1,7 @@
 ---
 publish: true
+created: 2026-11-11T19:19:47+08:00
+modified: 2026-11-11T22:48:29+08:00
 title: "Shanghai Mahjong: 给外国朋友的一页上海麻将入门"
 description: "Four sets, one pair. 一个可以边滚边玩的网页，让完全没碰过麻将的外国朋友，看完就能上桌打上海敲麻。"
 tags:

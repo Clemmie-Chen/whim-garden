@@ -4,7 +4,7 @@ aliases:
   - quartz-guide
 description: "一份「踩坑实录版」教程。目标：在 Obsidian 里写笔记，标记一下就能自动发布到你自己的域名上，私人笔记永远不外泄。"
 created: 2026-06-01T07:43:13.079+08:00
-modified: 2026-06-01T14:26:46.854+08:00
+modified: 2026-12-08T18:00:00+08:00
 tags:
   - build
 ---
@@ -93,6 +93,8 @@ npx quartz build --serve
 
 打开 http://localhost:8080 能看到网站雏形，就算通关。Ctrl+C 停掉。
 
+装插件会生成一个 `quartz.lock.json`，记下了每个插件装的是哪个版本。**一定要把它提交到 GitHub**，Cloudflare 要靠它装同样版本的插件。
+
 ---
 
 ## 里程碑 2：推上 GitHub
@@ -137,7 +139,7 @@ npx quartz sync --no-pull
    |---|---|
    | Production branch | **`v5`** ⚠️ 不是 main！ |
    | Framework preset | None |
-   | Build command | `npx quartz plugin install --from-config && npx quartz build` |
+   | Build command | `npx quartz plugin install && npx quartz build` |
    | Build output directory | `public` |
 
 5. 展开 **Environment variables**，加一个 **`NODE_VERSION` = `22`**（Cloudflare 默认 Node 太老，不加会 build 失败）
@@ -217,7 +219,9 @@ TUI（可视化配置工具）有个 bug：遇到内置插件会报 `source.star
 
 ### 6. Cloudflare build 失败：`Could not resolve "../../.quartz/plugins"`
 
-插件编译产物（`.quartz/plugins`）没推上 GitHub，Cloudflare 那边缺。**解法**：把 Cloudflare 的 build command 改成 `npx quartz plugin install --from-config && npx quartz build`（先装插件再 build）。
+插件编译产物（`.quartz/plugins`）没推上 GitHub，Cloudflare 那边缺。**解法**：把 Cloudflare 的 build command 改成 `npx quartz plugin install && npx quartz build`（先装插件再 build）。
+
+⚠️ 别加 `--from-config`。加了它，Cloudflare 每次 build 都会把插件装成最新版，不按 `quartz.lock.json` 锁定的版本。哪天插件更新了、和你仓库里的 Quartz 对不上，build 就会突然失败（我遇到的报错是 `virtualPages is not iterable`），而且推什么都失败。不加它，就按锁定的版本装，本地能 build 的，Cloudflare 上也能。
 
 ### 7. Cloudflare 用了 Node 18，版本太老
 

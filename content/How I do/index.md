@@ -1,7 +1,7 @@
 ---
 publish: true
 title: How I do
-description: "自己动手做的小工具和教程：上海话注音、上海麻将入门、租房比房地图、用 Obsidian + Quartz 搭这座花园，以及给 Mac 原生词典加词典。"
+description: 自己动手做的小工具和教程：上海话注音、上海麻将入门、租房比房地图、用 Obsidian + Quartz 搭这座花园，以及给 Mac 原生词典加词典。
 created: 2026-12-08T17:39:58.317+08:00
 modified: 2026-12-08T17:39:58.317+08:00
 ---

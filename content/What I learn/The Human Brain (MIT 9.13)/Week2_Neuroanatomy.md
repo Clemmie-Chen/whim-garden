@@ -1,17 +1,18 @@
 ---
 publish: true
 title: Lecture 2 笔记：Neuroanatomy 神经解剖
-tags:
-  - cog-neuro-sci
 created: 2026-06-03T13:04:25.072+08:00
 modified: 2026-06-03T17:18:07.629+08:00
+tags:
+  - cog-neuro-sci
 ---
+
 官方资源（Spring 2019）：
 
-- **Video（YouTube）**：[https://www.youtube.com/watch?v=bAkuNXtgrLA](https://www.youtube.com/watch?v=bAkuNXtgrLA)
-- **Transcript（逐字稿 PDF）**：[https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/2e0ce075c0db01906a42a477ea5c85a9_bAkuNXtgrLA.pdf](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/2e0ce075c0db01906a42a477ea5c85a9_bAkuNXtgrLA.pdf)
+- **Video（YouTube）**：<https://www.youtube.com/watch?v=bAkuNXtgrLA>
+- **Transcript（逐字稿 PDF）**：<https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/2e0ce075c0db01906a42a477ea5c85a9_bAkuNXtgrLA.pdf>
 - **Lecture Notes（讲义幻灯片 PDF，2MB，含真实脑图）**：在课程 [Lecture Notes 页面](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/lecture-notes/) 选 "Lecture 2: Neuroanatomy"（[直链](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/6d88ebb643b7b460f08ed5382a0b9898_MIT9_13S19_L02.pdf)）
-- **课程主页**：[https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/)
+- **课程主页**：<https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/>
 
 > **本节定位**：一节"压缩补课"。Kanwisher 默认你修过 9.00（普通心理学）与 9.01（神经科学导论），所以飞快地过基础。真正目的是为**周三的真实人脑解剖示范（dissection）**做铺垫——解剖时肉眼最容易认出的是**皮层下结构（subcortical structures）**，因为皮层各处看起来都差不多，皮层下的结构才"长得不一样"。
 >
@@ -109,13 +110,13 @@ modified: 2026-06-03T17:18:07.629+08:00
 
 - 比喻：大脑的**中央车站（Grand Central Station）**，位于脑正中央，体积很大。
 - 核心作用：**绝大多数感觉信息都要先经过丘脑，再上行到皮层**。
-    - 听觉：耳 → 丘脑 → 听觉皮层
-    - 触觉（somatosensory）：皮肤 → 丘脑 → 躯体感觉皮层
-    - 视觉：眼 → 丘脑里的 **LGN（外侧膝状体，lateral geniculate nucleus）** → 视觉皮层
+  - 听觉：耳 → 丘脑 → 听觉皮层
+  - 触觉（somatosensory）：皮肤 → 丘脑 → 躯体感觉皮层
+  - 视觉：眼 → 丘脑里的 **LGN（外侧膝状体，lateral geniculate nucleus）** → 视觉皮层
 - ⭐ **必考例外**：**嗅觉（olfactory）是唯一不经过丘脑**、直接进入嗅觉皮层的感觉通道。
 - **丘脑不只是被动中继**的两个证据：
-    1. 从初级视觉皮层**往回**通向丘脑的连接，是正向连接的 **10 倍**——大量"自上而下"的调控。
-    2. Mike Halassa（本系）的小鼠研究：任务切换时，丘脑在**门控（gating）皮层区域之间的信息流**上起关键作用，参与高级认知。
+  1. 从初级视觉皮层**往回**通向丘脑的连接，是正向连接的 **10 倍**——大量"自上而下"的调控。
+  2. Mike Halassa（本系）的小鼠研究：任务切换时，丘脑在**门控（gating）皮层区域之间的信息流**上起关键作用，参与高级认知。
 
 ### 6.2 海马体 Hippocampus
 
@@ -161,14 +162,14 @@ modified: 2026-06-03T17:18:07.629+08:00
 
 > **怎么测**：把**微电极**插到猴子视觉皮层某神经元旁，记录放电（spikes）；训练猴子**盯住固定点不动眼**（让视野与视网膜位置对齐）；在视野**不同位置**逐个呈现刺激，看哪里能让它放电。
 
-> **定义**：**能驱动某个特定神经元（让它改变放电）的那块视觉空间 = 该神经元的感受野（RF）。** 不同细胞有不同 RF；有些细胞不仅对**位置**敏感，还对刺激的**其他属性（形状、颜色、运动方向）**调谐。**相邻皮层细胞的 RF 在视野里也相邻 → 由此产生 retinotopic maps（视觉拓扑地图）。**
+> **定义**：**能驱动某个特定神经元（让它改变放电）的那块视觉空间 = 该神经元的感受野（RF）。** 不同细胞有不同 RF；有些细胞不仅对**位置**敏感，还对刺激的\*\*其他属性（形状、颜色、运动方向）\*\*调谐。**相邻皮层细胞的 RF 在视野里也相邻 → 由此产生 retinotopic maps（视觉拓扑地图）。**
 
 **两个关键性质（补充，承接上面的"调谐"）**
 
 1. **空间受限（spatially restricted）**：每个视觉神经元只"看"视野一小块；无数感受野各管一小块、拼起来覆盖全视野——这正是 retinotopy 的细胞基础。
-2. **结构化（不是"亮就兴奋"）** ⭐ 感受野内部常是**中心–周边拮抗（center-surround）**结构（最早在视网膜神经节细胞和 LGN 上发现）：
-    - **On-center**：光打中心 → 放电↑；打周边环 → 被抑制。**Off-center** 相反。
-    - 后果：神经元对**均匀光照几乎无反应**，对**明暗边界 / 对比 / 边缘**反应强烈——视觉系统从第一站起就在**提取对比、丢弃冗余**。
+2. **结构化（不是"亮就兴奋"）** ⭐ 感受野内部常是\*\*中心–周边拮抗（center-surround）\*\*结构（最早在视网膜神经节细胞和 LGN 上发现）：
+   - **On-center**：光打中心 → 放电↑；打周边环 → 被抑制。**Off-center** 相反。
+   - 后果：神经元对**均匀光照几乎无反应**，对**明暗边界 / 对比 / 边缘**反应强烈——视觉系统从第一站起就在**提取对比、丢弃冗余**。
 
 **⭐ 最重要的规律：沿通路越往上，感受野越大、越复杂**
 
@@ -190,7 +191,8 @@ modified: 2026-06-03T17:18:07.629+08:00
 官方"Retinotopic Maps"一页：
 
 > **Retinotopy（视觉拓扑）**：视觉场景中**相邻的部分，映射到皮层上相邻的位置**。
-> - 猴脑证据：**Tootell et al., 1982**，用**脱氧葡萄糖（deoxyglucose）**法在猕猴 V1 上"印"出刺激图案。
+>
+> - 猴脑证据：**Tootell et al., 1982**，用\*\*脱氧葡萄糖（deoxyglucose）\*\*法在猕猴 V1 上"印"出刺激图案。
 > - 人脑证据：**Polimeni et al., 2009**，**7T fMRI** 看到同样的视觉拓扑结构。
 > - ⭐ **术语（同一块脑区的三个名字）**：**V1 = 初级视觉皮层（primary visual cortex）= 纹状皮层（striate cortex）**（= Brodmann 17 区，见 §12）。
 
@@ -214,7 +216,7 @@ modified: 2026-06-03T17:18:07.629+08:00
 2. **连接独特（Connectivity to other areas）**：与脑内其他区域的连接组合独一无二（"连接指纹"）。
 3. **细胞构筑独特（Distinctive layer structure / cell types，"cytoarchitecture"）**——**（sometimes）**：切片染色后显微镜下的层结构/细胞类型与邻区不同（对初级感觉/运动区明显，对许多其他区则模糊）。
 
-> 接着官方用一个**经典正例 MT 区（V5）**逐条走通这三条标准——"How do we know this? lots of ways…"。
+> 接着官方用一个\*\*经典正例 MT 区（V5）\*\*逐条走通这三条标准——"How do we know this? lots of ways…"。
 
 ---
 
@@ -233,12 +235,12 @@ MT（也叫 V5）是初级区之外**最没争议**的皮层区，专门处理**
 
 - **微刺激（microstimulation）**：电刺激 MT 一小块，能影响猴子报告的运动方向 → MT **因果性地参与**运动知觉。
 - **脑损伤患者**：MT 受损 → **运动失认（akinetopsia）**：看不见运动，过马路、接球、倒水都困难。经典病例为 **Zihl et al., 1983** 报告的**双侧 MT 损伤**患者。
-    - ⭐ Kanwisher 反复强调的区分：**"记录到反应" ≠ "证明因果作用"**。
+  - ⭐ Kanwisher 反复强调的区分：**"记录到反应" ≠ "证明因果作用"**。
 
 **③ 连接 & 细胞构筑证据**
 
 - 连接：在那张著名的猴视觉皮层"恐怖接线图"（**Felleman & Van Essen, 1991**）里，MT 有一套区别于其他区的**连接指纹**。
-- 细胞构筑：用**细胞色素氧化酶（cytochrome oxidase，指示高代谢活性）**染色，MT 呈一块明显深色斑——组织学上与邻区不同。
+- 细胞构筑：用\*\*细胞色素氧化酶（cytochrome oxidase，指示高代谢活性）\*\*染色，MT 呈一块明显深色斑——组织学上与邻区不同。
 
 ---
 
@@ -350,6 +352,6 @@ MT（也叫 V5）是初级区之外**最没争议**的皮层区，专门处理**
 
 ### 一句话总结本节
 
-> 先用 **Motion Demo**（含 **Marr 预告**）建立"运动是独立、必要的视觉信息"的直觉；再为周三解剖**补全脑的零件命名**（脑干 / 小脑 / 丘脑 / 海马 / 杏仁核 / 白质 / 皮层，并把白质的"六点重要性"补齐）；最后学会全课最核心的方法论——**靠"功能 + 连接指纹 + 细胞构筑"三条标准判定一块皮层是否独立"区域"**，并以 **MT 区**作为完整范例走通这套逻辑，全程区分**"有反应" vs "有因果"**。
+> 先用 **Motion Demo**（含 **Marr 预告**）建立"运动是独立、必要的视觉信息"的直觉；再为周三解剖**补全脑的零件命名**（脑干 / 小脑 / 丘脑 / 海马 / 杏仁核 / 白质 / 皮层，并把白质的"六点重要性"补齐）；最后学会全课最核心的方法论——**靠"功能 + 连接指纹 + 细胞构筑"三条标准判定一块皮层是否独立"区域"**，并以 **MT 区**作为完整范例走通这套逻辑，全程区分\*\*"有反应" vs "有因果"\*\*。
 
 > **关联**：[[Week_1_Reading_Kanwisher2010_功能特异性]]（功能特异性主线）、[[Week2_Reading2_Tootell1995_运动后效在人脑 MT 区的成像]]（本节 MT + 运动后效的成像证据）、[[Week4_CogNeuroMethodsI_笔记]]（接续 Marr 框架与方法工具箱）。下接 Lecture 3：人脑解剖示范（dissection，未录像）。

@@ -1,10 +1,10 @@
 ---
 publish: true
-description: "从罗诉韦德案被推翻说起：读《The Enigma of Clarence Thomas》，看托马斯大法官如何从经历种族歧视走向「黑人自成社区」的保守主义，以及这对左右翼的启示。"
+description: 从罗诉韦德案被推翻说起：读《The Enigma of Clarence Thomas》，看托马斯大法官如何从经历种族歧视走向「黑人自成社区」的保守主义，以及这对左右翼的启示。
+created: 2022-08-28T10:48:56+08:00
+modified: 2026-12-08T17:39:58.317+08:00
 tags:
   - philosophy
-created: 2022-08-28T10:48:56+08:00
-modified: 2026-12-08T17:30:00+08:00
 ---
 
 > 原发于[豆瓣](https://www.douban.com/note/836934985/)，2022-08-28。

@@ -1,8 +1,8 @@
 ---
 publish: true
-description: "给 macOS 原生词典 App 添加第三方词典的教程整理：一个自制的词根词典、我跑通了的教程、失败经历，以及别人分享的词典资源。"
+description: 给 macOS 原生词典 App 添加第三方词典的教程整理：一个自制的词根词典、我跑通了的教程、失败经历，以及别人分享的词典资源。
 created: 2022-03-04T15:57:29+08:00
-modified: 2026-12-08T17:30:00+08:00
+modified: 2026-12-08T17:39:58.316+08:00
 ---
 
 > 原发于[豆瓣](https://www.douban.com/note/826877236/)，2022-03-04。
@@ -42,5 +42,5 @@ mac 自带的词典大部分都是牛津系的，死贵而且买不到，好用�
 ## 5. 别人发的资源
 
 - [Macmillan English Dictionary 2nd Edition](https://pan.baidu.com/s/1fJ3bDZXS4unUB0kAtXvSSw) 密码：hhzd
-- [Longman Dictionary of Contemporary English, 5/e](https://pan.baidu.com/s/1lgAuV8T78Lm-7-RTojifCQ) 密码：9t9j（包括 Longman5 与 Longman5_Extras 两部分，有单词和例句的发音）
+- [Longman Dictionary of Contemporary English, 5/e](https://pan.baidu.com/s/1lgAuV8T78Lm-7-RTojifCQ) 密码：9t9j（包括 Longman5 与 Longman5\_Extras 两部分，有单词和例句的发音）
 - [牛津、朗文、剑桥、柯林斯四合一双解版](https://pan.baidu.com/share/init?surl=AEGTs6nd3bxpC_g0cv5YiQ) 密码：pv8a（这本词典没有发音，另外需安装 Kingsoft Phonetic Plain 字体，否则音标显示不正常。[字体地址](https://pan.baidu.com/s/18JHD5owSU28eeJ1hzXX03g) 密码：mgjw）

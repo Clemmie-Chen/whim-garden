@@ -1,13 +1,13 @@
 ---
 publish: true
-title: "Shanghai Mahjong: 给外国朋友的一页上海麻将入门"
-description: 让完全没碰过麻将的外国朋友，看完就能上桌打上海敲麻。
 aliases:
   - shanghai-mahjong
+title: "Shanghai Mahjong: 给外国朋友的一页上海麻将入门"
+description: 让完全没碰过麻将的外国朋友，看完就能上桌打上海敲麻。
+created: 2026-11-11T19:19:47+08:00
+modified: 2026-12-08T17:39:58.315+08:00
 tags:
   - build
-created: 2026-11-11T19:19:47+08:00
-modified: 2026-12-08T17:39:58.314+08:00
 ---
 
 > 起点很简单：想让外国朋友看完一个网页，就能看懂麻将的核心规则，直接上桌。
@@ -15,6 +15,7 @@ modified: 2026-12-08T17:39:58.314+08:00
 > 👉 <a href="/static/shanghai-mahjong/" data-router-ignore data-no-popover="true"><strong>打开页面 · Shanghai Mahjong</strong></a>
 
 <style>@media (max-width: 800px) { .mj-preview { display: none; } }</style>
+
 <iframe class="mj-preview" src="/static/shanghai-mahjong/" title="Shanghai Mahjong" loading="lazy" style="width:100%;height:80vh;border:1px solid #16130f33;"></iframe>
 
 ---
@@ -35,5 +36,3 @@ modified: 2026-12-08T17:39:58.314+08:00
 - **差一张**：一手听牌的牌，从五张候选里挑出能胡的那张，选对了牌会落进手牌。
 - **谁打的这张牌？** 点上家、对家或下家，告诉你这张牌能喊什么。吃只能吃上家，这条最容易记错。
 - **算分器**：选牌型、填花数，实时算出 番 ×（1 + 花），超过封顶自动截断。
-
-

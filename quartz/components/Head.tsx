@@ -44,7 +44,13 @@ export default (() => {
     const slug = fileData.slug ?? ""
     const isArticle = slug !== "404" && !slug.endsWith("index") && !slug.startsWith("tags/")
     const siteUrl = `https://${cfg.baseUrl}/`
-    const author = { "@type": "Person", name: cfg.pageTitle, url: siteUrl }
+    // sameAs ties this site to the author's other profiles, so AI answers can tell it's the same person
+    const author = {
+      "@type": "Person",
+      name: cfg.pageTitle,
+      url: siteUrl,
+      sameAs: ["https://github.com/Clemmie-Chen", "https://www.douban.com/people/143130567/"],
+    }
     const jsonLd = isArticle
       ? {
           "@context": "https://schema.org",

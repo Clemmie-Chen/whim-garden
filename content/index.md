@@ -1,6 +1,7 @@
 ---
 publish: true
-title: Welcome 🌱 !
+description: "Clemmie Chen's digital garden: notes on cognitive neuroscience, LLMs, philosophy and linguistics, plus small tools I built, like a Shanghainese romanizer and a one-page Shanghai mahjong primer."
+title: "Whim Garden 🌱"
 created: 2026-06-01T07:37:35.935+08:00
 modified: 2026-06-03T17:24:52.360+08:00
 ---

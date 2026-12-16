@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>如何说动森 · Clemmie Chen</title>
+<meta name="description" content="动森的说话声为什么不是中文却像中文，听不懂却听得出情绪：一个 7 页的语音学小 pre。">
+<link rel="canonical" href="https://clemmiechen.cc/static/dongsen/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Clemmie Chen">
+<meta property="og:title" content="如何说动森">
+<meta property="og:description" content="动森的说话声为什么不是中文却像中文，听不懂却听得出情绪：一个 7 页的语音学小 pre。">
+<meta property="og:url" content="https://clemmiechen.cc/static/dongsen/">
+<meta property="og:image" content="https://clemmiechen.cc/static/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700;900&family=ZCOOL+KuaiLe&display=swap" rel="stylesheet">
+<style>
+* { margin: 0 }
+html, body { height: 100%; background: #111; overflow: hidden }
+body { font: 32px/1.2 sans-serif }
+#stage { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: 0 0 }
+#stage > section { position: absolute; inset: 0; width: 1920px; height: 1080px; overflow: hidden; box-sizing: border-box; display: none }
+#stage > section.on { display: flex }
+p, li, h1, h2, h3, td, th { overflow-wrap: break-word; text-wrap: pretty }
+x-connector { display: block; border-style: solid none none none; position: relative }
+x-connector::after { content: ""; position: absolute; right: -2px; top: -10px; border-left: 14px solid currentColor; border-top: 8px solid transparent; border-bottom: 8px solid transparent }
+#bar { position: fixed; right: 16px; bottom: 12px; display: flex; gap: 8px; align-items: center; font: 14px/1 system-ui, sans-serif; color: #fff9; z-index: 2 }
+#bar button { font: inherit; color: #fff; background: #0006; border: 1px solid #fff4; border-radius: 6px; padding: 6px 10px; cursor: pointer }
+:root {
+  --dark: #1E3A2B;
+  --light: #F7F2E4;
+  --paper: #EDE4CC;
+  --body: #4B5A4F;
+  --leaf: #2F7550;
+  --sun: #E9B949;
+  --orange: #A9561A;
+  --soft: #C9D8C5;
+  --ghost: #B9B3A2;
+}
+
+body { font-family: 'Noto Sans SC', Arial, sans-serif; color: var(--dark); }
+
+section {
+  padding: 128px;
+  background: var(--light);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+section.dark { background: var(--dark); }
+section.foot { padding: 128px 128px 160px; }
+
+/* type scale: 160 / 64 / 40 / 30 / 24 */
+.eyebrow { font-size: 24px; font-weight: 700; color: var(--leaf); letter-spacing: 4px; margin: 0 0 16px 0; }
+.eyebrow-dk { font-size: 24px; font-weight: 700; color: var(--sun); letter-spacing: 4px; margin: 0 0 16px 0; }
+.title { font-size: 64px; font-weight: 900; line-height: 1.15; color: var(--dark); margin: 0 0 48px 0; }
+.title-dk { font-size: 64px; font-weight: 900; line-height: 1.15; color: var(--light); margin: 0 0 48px 0; }
+.txt { font-size: 30px; line-height: 1.5; color: var(--body); margin: 0; }
+.txt-dk { font-size: 30px; line-height: 1.5; color: var(--soft); margin: 0; }
+.small { font-size: 24px; line-height: 1.4; color: var(--body); margin: 0; }
+.small-dk { font-size: 24px; line-height: 1.4; color: var(--soft); margin: 0; }
+.big { font-size: 40px; font-weight: 700; line-height: 1.35; color: var(--dark); margin: 0; }
+.big-dk { font-size: 40px; font-weight: 700; line-height: 1.35; color: var(--light); margin: 0; }
+.mark { color: var(--leaf); }
+.mark-dk { color: var(--sun); }
+
+.display { font-family: 'ZCOOL KuaiLe', 'Noto Sans SC', Arial, sans-serif; font-size: 160px; line-height: 1.1; color: var(--light); margin: 0; font-weight: 400; }
+
+/* cards */
+.card { background: var(--paper); border-radius: 24px; padding: 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; }
+.card-dk { background: #2A4A38; border-radius: 24px; padding: 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; }
+.card-h { font-size: 40px; font-weight: 900; line-height: 1.25; color: var(--dark); margin: 0; }
+.card-h-dk { font-size: 40px; font-weight: 900; line-height: 1.25; color: var(--light); margin: 0; }
+.num { font-size: 30px; font-weight: 900; color: var(--dark); background: var(--sun); border-radius: 999px; width: 56px; height: 56px; line-height: 56px; text-align: center; margin: 0; }
+.tag { font-size: 24px; font-weight: 700; color: var(--leaf); margin: 0; letter-spacing: 2px; }
+.tag-o { font-size: 24px; font-weight: 700; color: var(--orange); margin: 0; letter-spacing: 2px; }
+
+.row { display: flex; flex-direction: row; gap: 32px; }
+.col { display: flex; flex-direction: column; gap: 16px; }
+.grow { flex: 1; }
+
+/* kana chips */
+.chips { display: flex; flex-direction: row; gap: 20px; align-items: flex-end; }
+.chipcol { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.kana { font-size: 60px; font-weight: 700; color: var(--dark); background: var(--sun); border-radius: 24px; width: 104px; height: 104px; line-height: 104px; text-align: center; margin: 0; }
+.kana-sm { font-size: 40px; font-weight: 700; color: var(--dark); background: var(--sun); border-radius: 16px; width: 72px; height: 72px; line-height: 72px; text-align: center; margin: 0; }
+.blip { width: 72px; height: 40px; display: flex; flex-direction: row; gap: 6px; align-items: center; justify-content: center; }
+.bar { width: 8px; background: var(--sun); border-radius: 4px; }
+.bar-g { width: 6px; background: var(--leaf); border-radius: 3px; }
+
+/* footer */
+.footer { position: absolute; left: 128px; bottom: 64px; width: 1664px; font-size: 24px; color: var(--body); margin: 0; }
+.footer-dk { position: absolute; left: 128px; bottom: 64px; width: 1664px; font-size: 24px; color: var(--soft); margin: 0; }
+
+/* motion */
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes pop { from { opacity: 0; transform: scale(0.5); } to { opacity: 1; transform: scale(1); } }
+@keyframes bounce { from { transform: scale(1, 0.3); } to { transform: scale(1, 1); } }
+.rise { animation: rise 600ms ease-out both; animation-delay: calc(var(--i, 0) * 120ms); }
+.pop { animation: pop 420ms ease-out both; animation-delay: calc(var(--i, 0) * 110ms); }
+
+.fragment { opacity: 0; transform: translateY(16px); transition: opacity 450ms ease, transform 450ms ease; }
+.fragment.visible { opacity: 1; transform: translateY(0); }
+
+/* feature badges: 特点一 green, 特点二 sun, 听不懂 grey */
+.badge { font-size: 24px; font-weight: 700; border-radius: 999px; padding: 6px 22px; margin: 0; white-space: nowrap; color: var(--dark); }
+.b1 { background: var(--soft); }
+.b2 { background: #F3D9A0; }
+.b0 { background: var(--paper); color: var(--body); }
+.list { margin: 0; padding-left: 1.2em; }
+.list li { margin-bottom: 10px; }
+
+/* line drawing for pitch contours */
+@keyframes draw { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+.draw { stroke-dasharray: 100; animation: draw 900ms ease-out both; animation-delay: calc(var(--i, 0) * 150ms); }
+
+@media (prefers-reduced-motion: reduce) { .rise, .pop, .draw { animation: none !important } .fragment { transition: none } }
+</style>
+</head>
+<body>
+<main id="stage">
+<section id="cover" class="dark" lang="zh-CN" data-transition="fade">
+<p class="eyebrow-dk rise" style="--i:0">一个语音学小 pre</p>
+<h1 class="display rise" style="--i:1">如何说动森</h1>
+<div style="flex:1"></div>
+<p class="txt-dk rise" style="--i:2; margin-bottom:24px">动森的说话声，有两个怪地方：</p>
+<div class="row" style="align-items:stretch">
+<div class="card-dk grow pop" style="--i:4; padding:48px; flex-direction:row; align-items:center; gap:32px"><p class="num" style="flex:none">1</p><p class="big-dk">不是中文，却听着像中文</p></div>
+<div class="card-dk grow pop" style="--i:6; padding:48px; flex-direction:row; align-items:center; gap:32px"><p class="num" style="flex:none">2</p><p class="big-dk">明明听不懂，却听得出情绪</p></div>
+</div>
+
+</section>
+
+<section id="like-language" lang="zh-CN" data-transition="fade">
+<p class="eyebrow">特点一 · 原理</p>
+<h2 class="title">音位对，组合也对，听着就像中文</h2>
+<div class="row" style="align-items:stretch">
+<div class="card rise" style="--i:1; flex:1.35; justify-content:space-evenly">
+<p class="tag">普通话的组合规则</p>
+<div class="row" style="gap:24px; align-items:center">
+<p class="num" style="background:#C9D8C5; flex:none">1</p><p class="txt">音节 = 声母 + 韵母，<b>没有复辅音</b></p>
+</div>
+<div class="row" style="gap:24px; align-items:center">
+<p class="num" style="background:#C9D8C5; flex:none">2</p><p class="txt">结尾的辅音<b>只有 n 和 ng</b></p>
+</div>
+<div class="row" style="gap:24px; align-items:center">
+<p class="num" style="background:#C9D8C5; flex:none">3</p><p class="txt" style="width:520px">每个音节<b>带一个声调</b></p>
+<svg aria-label="四个音节的音高曲线：平、升、降升、降" width="268" height="64" viewBox="0 0 268 64">
+<path class="draw" style="--i:4" pathLength="100" d="M4 12 L56 12" fill="none" stroke="#A9561A" stroke-width="6" stroke-linecap="round"/>
+<path class="draw" style="--i:5" pathLength="100" d="M74 44 L126 12" fill="none" stroke="#A9561A" stroke-width="6" stroke-linecap="round"/>
+<path class="draw" style="--i:6" pathLength="100" d="M142 34 Q160 64 194 28" fill="none" stroke="#A9561A" stroke-width="6" stroke-linecap="round"/>
+<path class="draw" style="--i:7" pathLength="100" d="M212 10 L264 56" fill="none" stroke="#A9561A" stroke-width="6" stroke-linecap="round"/>
+</svg>
+</div>
+</div>
+<div class="col" style="flex:1; gap:32px">
+<div class="card rise" style="--i:3; gap:8px">
+<p class="tag">音位对、组合对</p>
+<p class="big" style="font-family:Arial, sans-serif">tuō lǐn kuà mēi</p>
+<p class="txt">一个词也不是，<b>听着却像中文</b></p>
+</div>
+<div class="card rise" style="--i:5; gap:8px">
+<p class="tag-o">违反规则</p>
+<p class="big" style="font-family:Arial, sans-serif">sklap ŋut</p>
+<p class="txt">复辅音、ŋ 开头、p 和 t 结尾：<b>一听就不是中文</b></p>
+</div>
+</div>
+</div>
+<div style="flex:1"></div>
+<p class="big rise" style="--i:8">像不像中文，看音位和组合；<span class="mark">是不是中文，看能不能对上词</span></p>
+
+</section>
+
+<section id="ac-chinese" class="foot" lang="zh-CN" data-transition="fade">
+<p class="eyebrow">特点一 · 动森做了什么</p>
+<h2 class="title">动森的每个音节，都在中文的规则里</h2>
+<div class="col" style="gap:44px">
+<div class="row fragment" style="align-items:center">
+<p class="num">1</p><p class="txt" style="width:1180px"><b>每个单位是一段真人录的完整音节</b>：辅音 + 元音，没有复辅音</p>
+<p class="badge b1" style="margin-left:auto">组合对</p>
+</div>
+<div class="row fragment" style="align-items:center">
+<p class="num">2</p><p class="txt" style="width:1180px"><b>就算用的是日语音节</b>：ka、ma、na、ta、sa、ha 本来就是合法的中文音节</p>
+<p class="badge b1" style="margin-left:auto">音位对</p>
+</div>
+<div class="row fragment" style="align-items:center">
+<p class="num">3</p><p class="txt" style="width:1180px"><b>一个字一个音节，音节之间音高起伏</b>：听起来像声调（推测）</p>
+<p class="badge b1" style="margin-left:auto">像声调</p>
+</div>
+<div class="row fragment" style="align-items:center">
+<p class="num">4</p><p class="txt" style="width:1180px"><b>远超正常语速拼起来</b>：每秒远超 5–7 个音节，对不上词</p>
+<p class="badge b0" style="margin-left:auto">不是中文</p>
+</div>
+</div>
+<div style="flex:1"></div>
+<div class="row fragment" style="align-items:center; gap:24px">
+<p class="badge b2">待实测</p>
+<p class="txt">中文版用的是哪套音节？是不是一字一音节？音高起伏和字的声调对得上吗？</p>
+</div>
+<p class="footer">“中文版用日语音节”：机核用户投稿，Fatty书生（2020），作者明说是听感推测，证据是听不到“人”的 ri 这类音</p>
+
+</section>
+
+<section id="emotion" class="foot" lang="zh-CN" data-transition="fade">
+<p class="eyebrow">特点二 · 原理</p>
+<h2 class="title">音高、语速、响度按情绪的规律走，就听得出情绪</h2>
+<div class="row" style="align-items:stretch">
+<div class="card grow rise" style="--i:1">
+<h3 class="card-h">开心</h3>
+<svg aria-label="开心：音高高、起伏大" width="440" height="150" viewBox="0 0 440 150"><line x1="0" y1="75" x2="440" y2="75" stroke="#B9B3A2" stroke-width="2" stroke-dasharray="6 6"/><path class="draw" style="--i:2" pathLength="100" d="M10 60 C50 0 80 0 110 40 S170 100 200 30 S270 -10 300 45 S380 70 430 10" fill="none" stroke="#2F7550" stroke-width="6" stroke-linecap="round"/></svg>
+<p class="txt">音高<b>高</b> · 起伏<b>大</b> · <b>快</b></p>
+</div>
+<div class="card grow rise" style="--i:2">
+<h3 class="card-h">难过</h3>
+<svg aria-label="难过：音高低、起伏小" width="440" height="150" viewBox="0 0 440 150"><line x1="0" y1="75" x2="440" y2="75" stroke="#B9B3A2" stroke-width="2" stroke-dasharray="6 6"/><path class="draw" style="--i:3" pathLength="100" d="M10 105 C80 98 140 112 220 108 S360 120 430 128" fill="none" stroke="#2F7550" stroke-width="6" stroke-linecap="round"/></svg>
+<p class="txt">音高<b>低</b> · 起伏<b>小</b> · <b>慢</b></p>
+</div>
+<div class="card grow rise" style="--i:3">
+<h3 class="card-h">生气</h3>
+<svg aria-label="生气：音高偏高、短促有力" width="440" height="150" viewBox="0 0 440 150"><line x1="0" y1="75" x2="440" y2="75" stroke="#B9B3A2" stroke-width="2" stroke-dasharray="6 6"/><path class="draw" style="--i:4" pathLength="100" d="M10 50 L60 30 L100 70 L150 25 L190 65 L240 20 L280 60 L330 28 L370 66 L430 40" fill="none" stroke="#A9561A" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<p class="txt"><b>响</b> · <b>快</b> · 音高通常偏高</p>
+</div>
+</div>
+<div style="flex:1"></div>
+<div class="row" style="align-items:center; gap:32px">
+<div class="card rise" style="--i:6; gap:8px; flex:1.2">
+<p class="tag">字听不清，规律还在</p>
+<p class="big">隔着墙听人说话</p>
+<p class="txt">一个字也听不清，是吵架还是说笑，<b>一听就知道</b></p>
+</div>
+<p class="big rise" style="--i:8; flex:1">听得出情绪，看韵律；<br><span class="mark">听得懂内容，看字</span></p>
+</div>
+<p class="footer">情绪的声学规律：Juslin &amp; Laukka 2003 综述；把字滤掉仍能认出情绪：Scherer 等的内容遮蔽实验</p>
+
+</section>
+
+<section id="ac-emotion" class="foot" lang="zh-CN" data-transition="fade">
+<p class="eyebrow">特点二 · 动森做了什么</p>
+<h2 class="title">动森的音高，照着情绪的规律变</h2>
+<div class="col" style="gap:44px">
+<div class="row fragment" style="align-items:center">
+<p class="num">1</p><p class="txt" style="width:1180px"><b>开心</b>：整体音高升高</p>
+<p class="badge b2" style="margin-left:auto">合规律</p>
+</div>
+<div class="row fragment" style="align-items:center">
+<p class="num">2</p><p class="txt" style="width:1180px"><b>难过</b>：整体音高降低</p>
+<p class="badge b2" style="margin-left:auto">合规律</p>
+</div>
+<div class="row fragment" style="align-items:center">
+<p class="num">3</p><p class="txt" style="width:1180px"><b>翻文字翻得快</b>：说得更快，音高也更高，听着更急</p>
+<p class="badge b2" style="margin-left:auto">合规律</p>
+</div>
+<div class="row fragment" style="align-items:center">
+<p class="num">4</p><p class="txt" style="width:1180px"><b>生气</b>：整体音高降低，真人生气时音高通常偏高</p>
+<p class="badge b0" style="margin-left:auto">对不上</p>
+</div>
+</div>
+<div style="flex:1"></div>
+<div class="row fragment" style="align-items:center; gap:24px">
+<p class="badge b1">所以</p>
+<p class="txt">字听不懂不要紧：情绪靠的是这些韵律，不靠字</p>
+</div>
+<div class="row fragment" style="align-items:center; gap:24px; margin-top:24px">
+<p class="badge b0">待实测</p>
+<p class="txt">同一村民开心和生气时的平均音高、起伏范围；生气是不是真的变低</p>
+</div>
+<p class="footer">第 1–4 条：Nookipedia「Animalese」词条（粉丝 wiki，没有引用来源）</p>
+
+</section>
+
+<section id="recreate" lang="zh-CN" data-transition="fade">
+<p class="eyebrow">复刻</p>
+<h2 class="title">做一个中文版动物语，两个特点能复现吗</h2>
+<div class="row" style="gap:0; align-items:stretch">
+<div class="card grow rise" style="--i:0; padding:24px 32px; gap:8px"><p class="num">1</p><p class="txt"><b>录音节</b></p><p class="small">中文音节一套，日语假名一套</p></div>
+<x-connector head="end" style="width:48px; height:0; align-self:center; color:#2F7550; border-width:3px"></x-connector>
+<div class="card grow rise" style="--i:1; padding:24px 32px; gap:8px"><p class="num">2</p><p class="txt"><b>文本 → 单位</b></p><p class="small">汉字 → 拼音 → 一字一音节</p></div>
+<x-connector head="end" style="width:48px; height:0; align-self:center; color:#2F7550; border-width:3px"></x-connector>
+<div class="card grow rise" style="--i:2; padding:24px 32px; gap:8px"><p class="num">3</p><p class="txt"><b>压短拼接</b></p><p class="small">每字约 50–75 毫秒</p></div>
+<x-connector head="end" style="width:48px; height:0; align-self:center; color:#2F7550; border-width:3px"></x-connector>
+<div class="card grow rise" style="--i:3; padding:24px 32px; gap:8px"><p class="num">4</p><p class="txt"><b>加音高</b></p><p class="small">升调，再按下面的旋钮调</p></div>
+</div>
+<div style="flex:1"></div>
+<div class="row" style="align-items:stretch">
+<div class="grow col rise" style="--i:5; border-left:8px solid #C9D8C5; padding-left:32px; gap:12px">
+<p class="badge b1" style="align-self:flex-start">特点一的旋钮 · 各做几版盲听</p>
+<p class="txt"><b>音高</b>：按普通话声调走，还是随机抖动（约 ±1 个半音）？</p>
+<p class="txt"><b>音节</b>：中文的、日语的，还是故意违规的（如 skl-）？</p>
+<p class="small">问观众：哪版更像中文？</p>
+</div>
+<div class="grow col rise" style="--i:6; border-left:8px solid #F3D9A0; padding-left:32px; gap:12px">
+<p class="badge b2" style="align-self:flex-start">特点二的旋钮 · 做三种情绪</p>
+<p class="txt"><b>基础音高</b>、<b>起伏范围</b>、<b>语速</b></p>
+<p class="txt">做出开心、难过、生气三版</p>
+<p class="small">问观众：听出的是哪种情绪？</p>
+</div>
+</div>
+<p class="txt rise" style="--i:8; margin-top:64px"><b>底子</b>　开源 Python 版 animalese-generator　<b>分析</b>　Praat 语谱图，和原声并排比</p>
+
+</section>
+
+<section id="ending" class="dark foot" lang="zh-CN">
+<p class="eyebrow-dk">收尾</p>
+<h2 class="title-dk">最后，用复刻出来的动物语念出标题</h2>
+<div class="chips" style="gap:28px">
+<div class="chipcol pop" style="--i:2"><p class="kana" style="width:136px; height:136px; line-height:136px; font-size:80px">如</p><div class="blip"><div class="bar" style="height:18px"></div><div class="bar" style="height:34px"></div><div class="bar" style="height:22px"></div></div></div>
+<div class="chipcol pop" style="--i:3"><p class="kana" style="width:136px; height:136px; line-height:136px; font-size:80px">何</p><div class="blip"><div class="bar" style="height:30px"></div><div class="bar" style="height:16px"></div><div class="bar" style="height:26px"></div></div></div>
+<div class="chipcol pop" style="--i:4"><p class="kana" style="width:136px; height:136px; line-height:136px; font-size:80px">说</p><div class="blip"><div class="bar" style="height:14px"></div><div class="bar" style="height:30px"></div><div class="bar" style="height:36px"></div></div></div>
+<div class="chipcol pop" style="--i:5"><p class="kana" style="width:136px; height:136px; line-height:136px; font-size:80px">动</p><div class="blip"><div class="bar" style="height:34px"></div><div class="bar" style="height:22px"></div><div class="bar" style="height:14px"></div></div></div>
+<div class="chipcol pop" style="--i:6"><p class="kana" style="width:136px; height:136px; line-height:136px; font-size:80px">森</p><div class="blip"><div class="bar" style="height:20px"></div><div class="bar" style="height:36px"></div><div class="bar" style="height:24px"></div></div></div>
+</div>
+<div style="flex:1"></div>
+<div class="row" style="align-items:stretch">
+<div class="card-dk grow rise" style="--i:8; padding:32px"><p class="eyebrow-dk" style="margin:0">像中文</p><p class="txt-dk">音位对，组合也对</p></div>
+<div class="card-dk grow rise" style="--i:9; padding:32px"><p class="eyebrow-dk" style="margin:0">听得出情绪</p><p class="txt-dk">音高、语速按情绪的规律走</p></div>
+<div class="card-dk grow rise" style="--i:10; padding:32px"><p class="eyebrow-dk" style="margin:0">听不懂</p><p class="txt-dk">太快，对不上词</p></div>
+</div>
+<p class="footer-dk">资料：Nookipedia「Animalese」词条；机核 Fatty书生（2020）；开源复刻 animalese-generator（Python）、animalese.js、animalese（Rust）</p>
+
+</section>
+
+</main>
+<div id="bar"><button id="prev" aria-label="上一步">←</button><span id="count"></span><button id="next" aria-label="下一步">→</button></div>
+<script>
+const S=[...document.querySelectorAll('#stage > section')], stage=document.getElementById('stage');
+let i=0;
+const place=()=>{const k=Math.min(innerWidth/1920,innerHeight/1080);stage.style.left=(innerWidth-1920*k)/2+'px';stage.style.top=(innerHeight-1080*k)/2+'px';stage.style.transform=`scale(${k})`;};
+const show=(n,allFrags)=>{i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>s.classList.toggle('on',j===i));
+  S[i].querySelectorAll('.fragment').forEach(f=>f.classList.toggle('visible',!!allFrags));
+  document.getElementById('count').textContent=`${i+1} / ${S.length}`;history.replaceState(null,'','#'+(i+1));};
+const next=()=>{const f=S[i].querySelector('.fragment:not(.visible)');if(f)f.classList.add('visible');else if(i<S.length-1)show(i+1);};
+const prev=()=>{const v=[...S[i].querySelectorAll('.fragment.visible')];if(v.length)v.at(-1).classList.remove('visible');else if(i>0)show(i-1,true);};
+addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();next();}else if(['ArrowLeft','ArrowUp','PageUp'].includes(e.key)){e.preventDefault();prev();}});
+stage.addEventListener('click',e=>{(e.clientX<innerWidth/4?prev:next)();});
+document.getElementById('next').onclick=next;document.getElementById('prev').onclick=prev;
+addEventListener('resize',place);place();
+show((parseInt(location.hash.slice(1))||1)-1);
+</script>
+</body>
+</html>

@@ -109,6 +109,7 @@ section.foot { padding: 128px 128px 160px; }
 .b1 { background: var(--soft); }
 .b2 { background: #F3D9A0; }
 .b0 { background: var(--paper); color: var(--body); }
+.clip { display: block; border: 0; border-radius: 24px; background: #000; }
 .list { margin: 0; padding-left: 1.2em; }
 .list li { margin-bottom: 10px; }
 
@@ -122,8 +123,17 @@ section.foot { padding: 128px 128px 160px; }
 <body>
 <main id="stage">
 <section id="cover" class="dark" lang="zh-CN" data-transition="fade">
+<div class="row" style="justify-content:space-between; align-items:flex-start">
+<div class="col" style="gap:0; flex:none; white-space:nowrap">
 <p class="eyebrow-dk rise" style="--i:0">一个语音学小 pre</p>
 <h1 class="display rise" style="--i:1">如何说动森</h1>
+</div>
+<div class="col rise" style="--i:3; gap:12px; flex:none; width:720px">
+<iframe class="clip" width="720" height="405" src="https://www.youtube-nocookie.com/embed/L7BtMLt_sZ4?start=42&amp;end=50&amp;rel=0&amp;modestbranding=1&amp;enablejsapi=1" title="动森中文版村民说话原声，约 8 秒" allow="encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<p class="small-dk">原声 · 中文版村民：“嘿嘿，我听说了哦！高达！你昨天用铲子把钱埋进地里藏起来了吧？”</p>
+<p class="small-dk" style="font-size:20px; opacity:.7">视频：YouTube @chrisg1499「ACNH Language Comparison」0:42–0:50</p>
+</div>
+</div>
 <div style="flex:1"></div>
 <p class="txt-dk rise" style="--i:2; margin-bottom:24px">动森的说话声，有两个怪地方：</p>
 <div class="row" style="align-items:stretch">
@@ -327,7 +337,8 @@ section.foot { padding: 128px 128px 160px; }
 const S=[...document.querySelectorAll('#stage > section')], stage=document.getElementById('stage');
 let i=0;
 const place=()=>{const k=Math.min(innerWidth/1920,innerHeight/1080);stage.style.left=(innerWidth-1920*k)/2+'px';stage.style.top=(innerHeight-1080*k)/2+'px';stage.style.transform=`scale(${k})`;};
-const show=(n,allFrags)=>{i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>s.classList.toggle('on',j===i));
+const stopClips=()=>document.querySelectorAll('iframe.clip').forEach(f=>f.contentWindow?.postMessage('{"event":"command","func":"pauseVideo","args":[]}','*'));
+const show=(n,allFrags)=>{if(n!==i)stopClips();i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>s.classList.toggle('on',j===i));
   S[i].querySelectorAll('.fragment').forEach(f=>f.classList.toggle('visible',!!allFrags));
   document.getElementById('count').textContent=`${i+1} / ${S.length}`;history.replaceState(null,'','#'+(i+1));};
 const next=()=>{const f=S[i].querySelector('.fragment:not(.visible)');if(f)f.classList.add('visible');else if(i<S.length-1)show(i+1);};
@@ -336,6 +347,8 @@ addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown','PageDown',' ','Ente
 stage.addEventListener('click',e=>{(e.clientX<innerWidth/4?prev:next)();});
 document.getElementById('next').onclick=next;document.getElementById('prev').onclick=prev;
 addEventListener('resize',place);place();
+// Clicking the video moves keyboard focus into it; hand focus back so arrow keys and clickers keep turning slides.
+addEventListener('blur',()=>setTimeout(()=>{if(document.activeElement?.tagName==='IFRAME'){document.activeElement.blur();focus();}},200));
 show((parseInt(location.hash.slice(1))||1)-1);
 </script>
 </body>

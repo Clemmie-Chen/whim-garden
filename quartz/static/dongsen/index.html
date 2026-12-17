@@ -38,7 +38,7 @@ p, li, h1, h2, h3, td, th { overflow-wrap: break-word; text-wrap: pretty }
   --display: 'ZCOOL KuaiLe Local', 'ZCOOL KuaiLe', 'Noto Sans SC', sans-serif;
 }
 @font-face { font-family: 'ZCOOL KuaiLe Local'; src: url(zcool-kuaile.woff2) format('woff2'); }
-body { font: 32px/1.2 'Noto Sans', 'Noto Sans SC', sans-serif; color: var(--dark); }
+body { font: 32px/1.2 var(--display); color: var(--dark); font-synthesis: none; }
 ::selection { background: var(--sun); color: var(--dark); }
 
 section { padding: 120px 144px; background: var(--light); flex-direction: column; justify-content: center; gap: 72px; }

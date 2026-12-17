@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>如何说动森 · Clemmie Chen</title>
-<meta name="description" content="动森的说话声为什么不是中文却像中文，听不懂却听得出情绪：一个 8 页的语音学小 pre。">
+<meta name="description" content="动森的说话声为什么不是中文却像中文，听不懂却听得出情绪：一个 5 页的语音学小 pre。">
 <link rel="canonical" href="https://clemmiechen.cc/static/dongsen/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Clemmie Chen">
 <meta property="og:title" content="如何说动森">
-<meta property="og:description" content="动森的说话声为什么不是中文却像中文，听不懂却听得出情绪：一个 8 页的语音学小 pre。">
+<meta property="og:description" content="动森的说话声为什么不是中文却像中文，听不懂却听得出情绪：一个 5 页的语音学小 pre。">
 <meta property="og:url" content="https://clemmiechen.cc/static/dongsen/">
 <meta property="og:image" content="https://clemmiechen.cc/static/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -93,7 +93,7 @@ button.bubble:focus-visible { outline: 4px solid var(--leaf); outline-offset: 6p
 .arrow { flex: 0 0 96px; align-self: center; height: 3px; background: var(--leaf); position: relative; }
 .arrow::after { content: ""; position: absolute; right: -2px; top: -9px; border-left: 16px solid var(--leaf); border-top: 10px solid transparent; border-bottom: 10px solid transparent; }
 
-.grid { display: grid; grid-template-columns: 48px repeat(36, 22px); grid-template-rows: 60px; grid-auto-rows: 22px; gap: 3px; font-size: 16px; line-height: 22px; color: var(--body); }
+.grid { width: 1632px; display: grid; grid-template-columns: 56px repeat(36, 1fr); grid-template-rows: 60px; grid-auto-rows: 22px; gap: 3px; font-size: 16px; line-height: 22px; color: var(--body); }
 .grid .fh { writing-mode: vertical-rl; transform: rotate(180deg); align-self: end; text-align: left; line-height: 22px; }
 .grid .ih { text-align: right; padding-right: 10px; }
 .grid .c { background: var(--leaf); border-radius: 4px; }
@@ -134,7 +134,7 @@ button.bubble:focus-visible { outline: 4px solid var(--leaf); outline-offset: 6p
 </section>
 
 <section id="phonemes" lang="zh-CN" data-transition="fade">
-<h2 class="title">什么是音位，中文有哪些音位</h2>
+<h2 class="title">中文音位</h2>
 <div class="row ruled">
 <div class="col rise" style="--i:1; flex:0 0 480px; gap:28px">
 <p class="label">什么是音位</p>
@@ -158,19 +158,14 @@ button.bubble:focus-visible { outline: 4px solid var(--leaf); outline-offset: 6p
 </section>
 
 <section id="like-language" lang="zh-CN" data-transition="fade" style="gap:56px; padding-bottom:168px">
-<h2 class="title">音位的组合概率，符合中文字发音的常见概率</h2>
+<h2 class="title">中文音位组合概率分布</h2>
 <div class="row" style="align-items:flex-start; gap:80px">
 <div class="rise" style="--i:1">
 <div id="grid" class="grid" role="img" aria-label="普通话声母和韵母的组合频率图：横排韵母，竖排声母，颜色越深越常见，空白是中文没有的组合"></div>
 <div class="row" style="gap:12px; align-items:center; margin-top:20px"><span class="small">少见</span><span class="ramp"></span><span class="small">常见</span><span class="small" style="margin-left:24px">空白 = 中文没有这个组合</span></div>
 </div>
-<div class="col" style="flex:1; gap:44px">
-<div class="row fragment" style="gap:28px"><p class="num s">1</p><div class="col" style="gap:8px"><p class="h" style="font-size:40px">能拼的只有一半</p><p class="txt">22 个声母 × 36 个韵母 = 792 种组合，中文只用了 <b>405 种</b></p></div></div>
-<div class="row fragment" style="gap:28px"><p class="num s">2</p><div class="col" style="gap:8px"><p class="h" style="font-size:40px">用到的也不平均</p><p class="txt">最常见的 20 种占了 <b>27%</b>，前 100 种占了 <b>68%</b></p></div></div>
-<div class="row fragment" style="gap:28px"><p class="num s">3</p><div class="col" style="gap:8px"><p class="h" style="font-size:40px">耳朵认得这个分布</p><p class="txt">越贴近这个分布的假音节，母语者<b>越觉得像中文</b></p></div></div>
 </div>
-</div>
-<p class="footer">数据：jieba 词典词频 × pypinyin 拼音，按词频加权统计；∅ 为零声母。依据：Vitevitch &amp; Luce 等 1997（英语）；Myers 2015（普通话）</p>
+<p class="footer">数据：jieba 词典词频 × pypinyin 拼音，按词频加权统计；∅ 为零声母</p>
 <script>
 (()=>{const D=window.SYL={"∅":{"i":2608,"er":530,"ing":341,"uan":281,"u":778,"ü":970,"üan":763,"iu":1358,"ian":456,"ie":703,"ia":156,"ui":1206,"un":387,"üe":320,"iang":375,"ai":89,"in":338,"an":281,"uai":185,"ün":140,"iong":335,"uo":492,"uang":294,"iao":490,"e":105,"ua":35,"ang":5,"en":21,"a":55,"ao":34,"ueng":7,"ou":41,"o":7,"ei":0},"l":{"i":1179,"ie":85,"ai":495,"ing":271,"iang":387,"iu":218,"ian":237,"ong":70,"a":91,"uo":130,"ao":166,"e":951,"uan":35,"iao":112,"un":112,"u":260,"ei":128,"ou":47,"ü":169,"an":77,"ang":45,"in":119,"eng":27,"üe":33,"ia":4},"f":{"en":362,"a":560,"ang":481,"u":626,"an":249,"eng":206,"o":9,"ei":199,"ou":21},"j":{"ü":416,"i":1741,"in":662,"ian":866,"iu":515,"üan":43,"ia":652,"ie":565,"iao":432,"ing":675,"üe":184,"ün":292,"iang":376,"iong":4},"d":{"ui":399,"ao":935,"ing":267,"ian":317,"uo":301,"un":53,"a":983,"u":302,"ai":354,"i":902,"ong":428,"e":704,"ang":276,"ie":26,"an":326,"ou":269,"iao":70,"uan":151,"eng":294,"iu":5,"ei":1,"ia":0,"en":0},"b":{"u":1373,"a":298,"ai":210,"ei":482,"ian":330,"an":256,"en":261,"ao":337,"o":128,"i":331,"iao":236,"ing":270,"ie":95,"ang":80,"eng":8,"in":17},"sh":{"i":3442,"uang":51,"eng":711,"ang":676,"ou":473,"en":458,"ao":138,"u":536,"an":242,"e":280,"uo":349,"a":92,"un":27,"ui":220,"uan":2,"uai":25,"ai":4,"ua":8,"ei":0},"q":{"i":939,"ian":376,"ing":394,"üan":383,"iu":137,"ü":572,"in":118,"iang":132,"ie":91,"ün":53,"üe":141,"iao":91,"iong":11,"ia":9},"k":{"e":564,"uai":85,"u":67,"ou":154,"uan":33,"uang":83,"eng":5,"ong":116,"ai":215,"a":22,"en":20,"un":29,"ui":25,"an":174,"ao":88,"ang":61,"uo":56,"ua":14},"c":{"e":83,"i":374,"ong":183,"un":91,"eng":78,"ai":247,"an":82,"uo":49,"ang":36,"u":25,"ao":61,"ui":19,"ou":3,"uan":5,"en":4,"a":5},"h":{"u":355,"ui":686,"e":1004,"ao":301,"ua":508,"ai":392,"ong":119,"uo":335,"an":204,"ou":402,"ei":42,"en":118,"uang":173,"uan":136,"uai":41,"eng":36,"un":48,"ang":79,"a":22},"s":{"an":197,"i":473,"u":177,"ui":140,"uan":68,"uo":233,"ao":14,"un":39,"ang":13,"a":22,"ou":22,"e":90,"ai":47,"ong":85,"en":14,"eng":9},"zh":{"ong":1242,"i":1721,"ang":405,"an":350,"ou":212,"u":616,"uan":143,"e":1014,"ao":178,"uang":126,"eng":595,"un":55,"ai":27,"en":216,"ua":14,"uo":35,"a":31,"ui":27,"uai":1},"g":{"e":861,"ong":764,"uan":431,"ua":33,"ou":121,"en":98,"eng":101,"ao":306,"ang":102,"u":298,"ui":181,"uo":1122,"uang":152,"an":208,"uai":24,"ai":179,"un":12,"a":5,"ei":83},"m":{"u":235,"ing":421,"ei":404,"en":543,"i":178,"iao":48,"ian":276,"ai":73,"o":155,"a":189,"eng":65,"ang":35,"ao":93,"in":351,"an":88,"ou":37,"ie":15,"e":170,"iu":1},"x":{"iang":749,"ia":412,"iao":468,"in":490,"iong":70,"i":634,"ie":293,"ü":247,"iu":87,"ing":717,"ian":668,"üe":413,"ün":98,"üan":137},"p":{"i":105,"ing":211,"a":41,"ian":79,"in":142,"ai":114,"iao":31,"en":12,"o":90,"an":61,"ou":2,"u":79,"ie":3,"ang":32,"ao":50,"eng":46,"ei":67},"n":{"ian":534,"iu":32,"eng":251,"an":260,"ei":159,"a":303,"ao":39,"uo":16,"ü":93,"ai":33,"u":39,"iao":14,"i":318,"iang":27,"ing":33,"ong":89,"uan":11,"in":16,"ie":10,"ang":5,"üe":1,"en":5,"e":29,"ou":0},"t":{"ian":321,"ou":224,"iao":134,"uan":70,"ai":225,"ao":81,"ie":62,"uo":57,"ong":508,"u":201,"an":121,"i":404,"ing":175,"ang":85,"a":774,"ui":80,"eng":16,"e":114,"un":11},"z":{"ong":176,"uo":463,"i":848,"u":252,"e":129,"ai":968,"ao":141,"un":18,"ou":97,"an":39,"ui":193,"a":25,"ang":22,"ei":11,"en":47,"eng":73,"uan":7},"ch":{"ang":443,"u":635,"eng":727,"uang":75,"i":179,"ong":117,"uan":138,"un":51,"an":227,"en":104,"a":150,"e":92,"ao":117,"ui":22,"ou":48,"ai":15,"uai":1,"uo":4,"ua":0},"r":{"i":219,"en":1247,"eng":32,"u":337,"ong":98,"e":52,"an":220,"uan":20,"ou":33,"ui":15,"ang":68,"un":13,"uo":50,"ao":18,"ua":0}};
 const I=['∅','b','p','m','f','d','t','n','l','g','k','h','j','q','x','zh','ch','sh','r','z','c','s'];
@@ -184,70 +179,28 @@ g.innerHTML=h;})();
 
 </section>
 
-<section id="recreate" lang="zh-CN" data-transition="fade">
-<h2 class="title">把中文音节随机拼起来，就像动森在说中文</h2>
-<div class="row" style="gap:48px; align-items:flex-start">
-<div class="row rise" style="--i:0; gap:28px"><p class="num s">1</p><div class="col" style="gap:8px"><p class="h" style="font-size:40px">录音节</p><p class="txt">一个中文音节录一段</p></div></div>
-<span class="arrow rise" style="--i:1; margin:32px 24px 0" aria-hidden="true"></span>
-<div class="row rise" style="--i:2; gap:28px"><p class="num s">2</p><div class="col" style="gap:8px"><p class="h" style="font-size:40px">随机抽</p><p class="txt">按中文的组合概率抽，常见的多抽</p></div></div>
-</div>
-<div class="col rise" style="--i:4; gap:20px">
-<button class="bubble" id="sample-btn" style="border:0; font:inherit; text-align:left; cursor:pointer" onclick="event.stopPropagation(); sampleLine()" aria-label="换一句">
-<span class="nametag">随机抽出来的一句</span>
-<span id="sample" class="tiles"></span>
-</button>
-<p class="small" style="padding-left:88px">点一下换一句</p>
-</div>
-<script>
-function sampleLine(){
-  const D=window.SYL, Z={i:'yi',ia:'ya',ie:'ye',iao:'yao',iu:'you',ian:'yan',in:'yin',iang:'yang',ing:'ying',iong:'yong',u:'wu',ua:'wa',uo:'wo',uai:'wai',ui:'wei',uan:'wan',un:'wen',uang:'wang',ueng:'weng','ü':'yu','üe':'yue','üan':'yuan','ün':'yun'};
-  const all=[];let tot=0;
-  for(const i in D)for(const f in D[i]){const w=D[i][f]+1;tot+=w;all.push([w,i==='∅'?(Z[f]||f):(/^[jqx]$/.test(i)?i+f.replace('ü','u'):i+f)]);}
-  const pick=()=>{let r=Math.random()*tot;for(const [w,s] of all){if((r-=w)<0)return s;}return all[0][1];};
-  document.getElementById('sample').innerHTML=Array.from({length:10},()=>'<span class="tile">'+pick()+'</span>').join('');
-}
-sampleLine();
-</script>
-
-</section>
-
-<section id="demo-plain" lang="zh-CN" data-transition="fade">
-<h2 class="title">按这个思路拼出来，是这个效果</h2>
-<a class="link rise" style="--i:1" href="https://acedio.github.io/animalese.js/" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-<span class="label">纯音素拼接版本</span>
-<span class="h">Animalese.js 演示 <span>↗</span></span>
+<section id="generators" lang="zh-CN" data-transition="fade">
+<h2 class="title">几个动森语生成器</h2>
+<div class="row" style="gap:40px; align-items:stretch">
+<a class="link grow rise" style="--i:1" href="https://acedio.github.io/animalese.js/" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+<span class="num s">1</span>
+<span class="h">Animalese.js <span>↗</span></span>
+<span class="txt">纯音素拼接</span>
 <span class="small">acedio.github.io/animalese.js</span>
 </a>
-<p class="h rise" style="--i:3; margin-top:48px">但动森听起来比它<span class="mark">更顺畅柔和</span>，缺了啥呢？</p>
-</section>
-
-<section id="prosody" lang="zh-CN" data-transition="fade">
-<h2 class="title">缺的是韵律、语速、节奏</h2>
-<div class="row ruled">
-<div class="col grow pop" style="--i:1; gap:20px"><p class="num">1</p><p class="h" style="font-size:64px">韵律</p><p class="txt">词和句的韵律</p></div>
-<div class="col grow pop" style="--i:2; gap:20px"><p class="num">2</p><p class="h" style="font-size:64px">语速</p></div>
-<div class="col grow pop" style="--i:3; gap:20px"><p class="num">3</p><p class="h" style="font-size:64px">节奏</p></div>
-</div>
-<a class="link rise" style="--i:5" href="https://animalese-tts.izure.org" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-<span class="label">都加上的效果</span>
-<span class="h">animalese-tts 演示 <span>↗</span></span>
+<a class="link grow rise" style="--i:2" href="https://animalese-tts.izure.org" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+<span class="num s">2</span>
+<span class="h">animalese-tts <span>↗</span></span>
+<span class="txt">增加了音高和韵律</span>
 <span class="small">animalese-tts.izure.org</span>
 </a>
-</section>
-
-<section id="ending" class="dark" lang="zh-CN" style="padding-bottom:168px">
-<h2 class="title">最后，用复刻出来的动物语念出标题</h2>
-<div class="bubble rise" style="--i:1; align-self:flex-start; padding:80px 96px 72px">
-<div class="tiles" style="gap:24px">
-<span class="tile xl pop" style="--i:3">如</span><span class="tile xl pop" style="--i:4">何</span><span class="tile xl pop" style="--i:5">说</span><span class="tile xl pop" style="--i:6">动</span><span class="tile xl pop" style="--i:7">森</span>
+<a class="link grow rise" style="--i:3" href="https://www.wimouniv.com/en/animalese" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+<span class="num s">3</span>
+<span class="h">WimoUniv <span>↗</span></span>
+<span class="txt">去掉辅音，多用元音和半元音</span>
+<span class="small">wimouniv.com/en/animalese</span>
+</a>
 </div>
-</div>
-<div class="row ruled">
-<div class="col grow rise" style="--i:9; gap:12px"><p class="label">像中文</p><p class="txt">音位对，组合也对</p></div>
-<div class="col grow rise" style="--i:10; gap:12px"><p class="label">听得出情绪</p><p class="txt">音高、语速按情绪的规律走</p></div>
-<div class="col grow rise" style="--i:11; gap:12px"><p class="label">听不懂</p><p class="txt">太快，对不上词</p></div>
-</div>
-<p class="footer">资料：Nookipedia「Animalese」词条；机核 Fatty书生（2020）；开源复刻 animalese-generator（Python）、animalese.js、animalese（Rust）</p>
 </section>
 
 </main>

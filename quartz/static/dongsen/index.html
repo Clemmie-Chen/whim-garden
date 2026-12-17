@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>如何说动森 · Clemmie Chen</title>
-<meta name="description" content="动森的说话声为什么不是中文却像中文，听不懂却听得出情绪：一个 7 页的语音学小 pre。">
+<meta name="description" content="如何不说中文，却像在说中文：用音位、组合方式和频率、随意拼接三个要素讲动森的说话声。一个 9 页的语音学小 pre。">
 <link rel="canonical" href="https://clemmiechen.cc/static/dongsen/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Clemmie Chen">
 <meta property="og:title" content="如何说动森">
-<meta property="og:description" content="动森的说话声为什么不是中文却像中文，听不懂却听得出情绪：一个 7 页的语音学小 pre。">
+<meta property="og:description" content="如何不说中文，却像在说中文：用音位、组合方式和频率、随意拼接三个要素讲动森的说话声。一个 9 页的语音学小 pre。">
 <meta property="og:url" content="https://clemmiechen.cc/static/dongsen/">
 <meta property="og:image" content="https://clemmiechen.cc/static/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -109,6 +109,7 @@ section.foot { padding: 128px 128px 160px; }
 .b1 { background: var(--soft); }
 .b2 { background: #F3D9A0; }
 .b0 { background: var(--paper); color: var(--body); }
+.clip { display: block; border: 0; border-radius: 24px; background: #000; }
 .list { margin: 0; padding-left: 1.2em; }
 .list li { margin-bottom: 10px; }
 
@@ -122,202 +123,262 @@ section.foot { padding: 128px 128px 160px; }
 <body>
 <main id="stage">
 <section id="cover" class="dark" lang="zh-CN" data-transition="fade">
+<div class="row" style="justify-content:space-between; align-items:flex-start">
+<div class="col" style="gap:0; flex:none; white-space:nowrap">
 <p class="eyebrow-dk rise" style="--i:0">一个语音学小 pre</p>
 <h1 class="display rise" style="--i:1">如何说动森</h1>
+</div>
+<div class="col rise" style="--i:3; gap:12px; flex:none; width:720px">
+<video class="clip" width="720" height="405" src="/static/dongsen/villager-zh.mp4" poster="/static/dongsen/villager-zh.jpg" controls preload="auto" playsinline aria-label="动森中文版村民说话原声，5.7 秒"></video>
+<p class="small-dk">原声 · 中文版村民：“嘿嘿，我听说了哦！高达！你昨天用铲子把钱埋进地里藏起来了吧？”</p>
+<p class="small-dk" style="font-size:20px; opacity:.7">片段取自 YouTube @chrisg1499「ACNH Language Comparison」</p>
+</div>
+</div>
 <div style="flex:1"></div>
-<p class="txt-dk rise" style="--i:2; margin-bottom:24px">动森的说话声，有两个怪地方：</p>
+<div class="card-dk pop" style="--i:4; padding:48px; flex-direction:row; align-items:center; gap:32px"><p class="big-dk">动森的说话声：<span class="mark-dk">不是中文，却听着像中文</span></p></div>
+
+</section>
+
+<section id="question" lang="zh-CN" data-transition="fade">
+<p class="eyebrow">问题</p>
+<h2 class="title">如何说动森 = 如何不说中文，却像在说中文</h2>
 <div class="row" style="align-items:stretch">
-<div class="card-dk grow pop" style="--i:4; padding:48px; flex-direction:row; align-items:center; gap:32px"><p class="num" style="flex:none">1</p><p class="big-dk">不是中文，却听着像中文</p></div>
-<div class="card-dk grow pop" style="--i:6; padding:48px; flex-direction:row; align-items:center; gap:32px"><p class="num" style="flex:none">2</p><p class="big-dk">明明听不懂，却听得出情绪</p></div>
+<div class="card grow rise" style="--i:1; gap:8px">
+<p class="tag">像中文</p>
+<p class="big">光凭声音，就觉得是中文</p>
+<p class="txt">还没去理解意思，就已经判断出来了：<b>要在声音这一层像</b></p>
+</div>
+<div class="card grow rise" style="--i:2; gap:8px">
+<p class="tag-o">不是中文</p>
+<p class="big">想找词，一个也找不到</p>
+<p class="txt">听的人一直在找词，<b>可是对不上</b></p>
+</div>
+</div>
+<div style="flex:1"></div>
+<div class="col" style="gap:28px">
+<div class="row fragment" style="align-items:center">
+<p class="num">1</p><p class="txt" style="width:1180px"><b>用中文的音位</b></p>
+<p class="badge b1" style="margin-left:auto">像中文</p>
+</div>
+<div class="row fragment" style="align-items:center">
+<p class="num">2</p><p class="txt" style="width:1180px"><b>用中文的组合方式</b>，并且符合中文里的出现频率</p>
+<p class="badge b1" style="margin-left:auto">像中文</p>
+</div>
+<div class="row fragment" style="align-items:center">
+<p class="num">3</p><p class="txt" style="width:1180px"><b>随意拼接</b></p>
+<p class="badge b0" style="margin-left:auto">不是中文</p>
+</div>
 </div>
 
 </section>
 
-<section id="like-language" lang="zh-CN" data-transition="fade">
-<p class="eyebrow">特点一 · 原理</p>
-<h2 class="title">音位对，组合也对，听着就像中文</h2>
+<section id="phonemes" class="foot" lang="zh-CN" data-transition="fade">
+<p class="eyebrow">要素一 · 音位</p>
+<h2 class="title">只用中文里有的音</h2>
+<div class="row" style="align-items:stretch">
+<div class="card rise" style="--i:1; flex:1.35; gap:20px">
+<p class="tag">中文的音位系统</p>
+<p class="txt"><b>声母 21 个</b></p>
+<p class="big" style="font-family:Arial, sans-serif; font-size:34px; letter-spacing:2px">b p m f · d t n l · g k h · j q x · zh ch sh r · z c s</p>
+<p class="txt"><b>韵母 39 个</b>　如 a o e i u ü · ai ao · an ang …</p>
+<p class="txt"><b>声调 4 个</b>，另有轻声</p>
+</div>
+<div class="card rise" style="--i:3; flex:1; gap:20px">
+<p class="tag-o">中文里没有的音</p>
+<p class="txt"><b>th</b>　英语 <i>think</i></p>
+<p class="txt"><b>v</b>　英语 <i>very</i></p>
+<p class="txt"><b>小舌 r</b>　法语 <i>rouge</i></p>
+<p class="txt"><b>颤音 r</b>　西班牙语 <i>perro</i></p>
+</div>
+</div>
+<div style="flex:1"></div>
+<p class="big rise" style="--i:6">混进一个中文里没有的音，<span class="mark">就露馅了</span></p>
+<p class="footer">声母、韵母的数目按《汉语拼音方案》常见的教学口径；声母不含零声母</p>
+
+</section>
+
+<section id="phonotactics" lang="zh-CN" data-transition="fade">
+<p class="eyebrow">要素二 · 组合方式</p>
+<h2 class="title">音都对，拼法也得对</h2>
 <div class="row" style="align-items:stretch">
 <div class="card rise" style="--i:1; flex:1.35; justify-content:space-evenly">
-<p class="tag">普通话的组合规则</p>
+<p class="tag">中文的组合规则</p>
 <div class="row" style="gap:24px; align-items:center">
-<p class="num" style="background:#C9D8C5; flex:none">1</p><p class="txt">音节 = 声母 + 韵母，<b>没有复辅音</b></p>
+<p class="num" style="background:#C9D8C5; flex:none">1</p><p class="txt">音节 = 声母 + 韵母，<b>辅音不连在一起</b></p>
 </div>
 <div class="row" style="gap:24px; align-items:center">
 <p class="num" style="background:#C9D8C5; flex:none">2</p><p class="txt">结尾的辅音<b>只有 n 和 ng</b></p>
 </div>
 <div class="row" style="gap:24px; align-items:center">
 <p class="num" style="background:#C9D8C5; flex:none">3</p><p class="txt" style="width:520px">每个音节<b>带一个声调</b></p>
-<svg aria-label="四个音节的音高曲线：平、升、降升、降" width="268" height="64" viewBox="0 0 268 64">
+<svg aria-label="四个声调的音高曲线：平、升、降升、降" width="268" height="64" viewBox="0 0 268 64">
 <path class="draw" style="--i:4" pathLength="100" d="M4 12 L56 12" fill="none" stroke="#A9561A" stroke-width="6" stroke-linecap="round"/>
 <path class="draw" style="--i:5" pathLength="100" d="M74 44 L126 12" fill="none" stroke="#A9561A" stroke-width="6" stroke-linecap="round"/>
 <path class="draw" style="--i:6" pathLength="100" d="M142 34 Q160 64 194 28" fill="none" stroke="#A9561A" stroke-width="6" stroke-linecap="round"/>
 <path class="draw" style="--i:7" pathLength="100" d="M212 10 L264 56" fill="none" stroke="#A9561A" stroke-width="6" stroke-linecap="round"/>
 </svg>
 </div>
+<div class="row" style="gap:24px; align-items:center">
+<p class="num" style="background:#C9D8C5; flex:none">4</p><p class="txt">声母挑韵母：<b>j q x 只跟 i、ü 拼，g k h 不跟 i、ü 拼</b></p>
 </div>
-<div class="col" style="flex:1; gap:32px">
-<div class="card rise" style="--i:3; gap:8px">
-<p class="tag">音位对、组合对</p>
+</div>
+<div class="col" style="flex:1; gap:16px">
+<div class="card rise" style="--i:3; gap:2px; padding:20px 40px">
+<p class="tag">合法</p>
 <p class="big" style="font-family:Arial, sans-serif">tuō lǐn kuà mēi</p>
 <p class="txt">一个词也不是，<b>听着却像中文</b></p>
 </div>
-<div class="card rise" style="--i:5; gap:8px">
+<div class="card rise" style="--i:5; gap:2px; padding:20px 40px">
 <p class="tag-o">违反规则</p>
-<p class="big" style="font-family:Arial, sans-serif">sklap ŋut</p>
-<p class="txt">复辅音、ŋ 开头、p 和 t 结尾：<b>一听就不是中文</b></p>
+<p class="big" style="font-family:Arial, sans-serif">sklap　ŋut</p>
+<p class="txt">辅音连在一起、ng 打头、p 和 t 收尾</p>
+</div>
+<div class="card rise" style="--i:7; gap:2px; padding:20px 40px">
+<p class="tag-o">违反规则</p>
+<p class="big" style="font-family:Arial, sans-serif">gi</p>
+<p class="txt">g 和 i 都是中文的音，<b>但中文不这么拼</b></p>
 </div>
 </div>
 </div>
 <div style="flex:1"></div>
-<p class="big rise" style="--i:8">像不像中文，看音位和组合；<span class="mark">是不是中文，看能不能对上词</span></p>
+<p class="big rise" style="--i:9; margin-top:32px">音位对了还不够，<span class="mark">组合也得对</span></p>
 
 </section>
 
-<section id="ac-chinese" class="foot" lang="zh-CN" data-transition="fade">
-<p class="eyebrow">特点一 · 动森做了什么</p>
-<h2 class="title">动森的每个音节，都在中文的规则里</h2>
-<div class="col" style="gap:44px">
-<div class="row fragment" style="align-items:center">
-<p class="num">1</p><p class="txt" style="width:1180px"><b>每个单位是一段真人录的完整音节</b>：辅音 + 元音，没有复辅音</p>
-<p class="badge b1" style="margin-left:auto">组合对</p>
+<section id="frequency" class="foot" lang="zh-CN" data-transition="fade">
+<p class="eyebrow">要素二 · 频率</p>
+<h2 class="title">合法的音节，常用程度差别很大</h2>
+<div class="row" style="align-items:stretch">
+<div class="card grow rise" style="--i:1; gap:12px">
+<p class="tag">常用</p>
+<p class="big"><span style="font-family:Arial, sans-serif">de</span> 的 · <span style="font-family:Arial, sans-serif">shì</span> 是 · <span style="font-family:Arial, sans-serif">yī</span> 一 · <span style="font-family:Arial, sans-serif">bù</span> 不 · <span style="font-family:Arial, sans-serif">le</span> 了</p>
+<p class="txt">在文章里出现得<b>特别多</b></p>
 </div>
-<div class="row fragment" style="align-items:center">
-<p class="num">2</p><p class="txt" style="width:1180px"><b>就算用的是日语音节</b>：ka、ma、na、ta、sa、ha 本来就是合法的中文音节</p>
-<p class="badge b1" style="margin-left:auto">音位对</p>
+<div class="card grow rise" style="--i:2; gap:12px">
+<p class="tag-o">合法，但少见</p>
+<p class="big"><span style="font-family:Arial, sans-serif">diǎ</span> 嗲 · <span style="font-family:Arial, sans-serif">nüè</span> 虐 · <span style="font-family:Arial, sans-serif">sēn</span> 森</p>
+<p class="txt"><b>sēn</b> 在常用字里，几乎只有“森”这一个</p>
 </div>
-<div class="row fragment" style="align-items:center">
-<p class="num">3</p><p class="txt" style="width:1180px"><b>一个字一个音节，音节之间音高起伏</b>：听起来像声调（推测）</p>
-<p class="badge b1" style="margin-left:auto">像声调</p>
 </div>
-<div class="row fragment" style="align-items:center">
-<p class="num">4</p><p class="txt" style="width:1180px"><b>远超正常语速拼起来</b>：每秒远超 5–7 个音节，对不上词</p>
-<p class="badge b0" style="margin-left:auto">不是中文</p>
-</div>
+<div class="card rise" style="--i:4; margin-top:32px; flex-direction:row; align-items:center; gap:24px; padding:28px 40px">
+<p class="badge b0">待补</p>
+<p class="txt">中文音节频率图：用公开的字频数据，转成拼音，按音节汇总</p>
 </div>
 <div style="flex:1"></div>
-<div class="row fragment" style="align-items:center; gap:24px">
-<p class="badge b2">待实测</p>
-<p class="txt">中文版用的是哪套音节？是不是一字一音节？音高起伏和字的声调对得上吗？</p>
-</div>
-<p class="footer">“中文版用日语音节”：机核用户投稿，Fatty书生（2020），作者明说是听感推测，证据是听不到“人”的 ri 这类音</p>
+<p class="big rise" style="--i:6">“听着像不像”是从平时听到的频率里学来的：<span class="mark">常用音节越多，越像</span></p>
+<p class="footer">统计学习：Saffran, Aslin &amp; Newport 1996；音位组合概率：Vitevitch &amp; Luce 1999</p>
 
 </section>
 
-<section id="emotion" class="foot" lang="zh-CN" data-transition="fade">
-<p class="eyebrow">特点二 · 原理</p>
-<h2 class="title">音高、语速、响度按情绪的规律走，就听得出情绪</h2>
+<section id="concat" lang="zh-CN" data-transition="fade">
+<p class="eyebrow">要素三 · 拼接</p>
+<h2 class="title">随意拼，就对不上词</h2>
+<p class="txt rise" style="--i:1">每个音节单独随机抽：前后不成词，也没有语法</p>
+<div class="chips" style="gap:20px; margin-top:48px">
+<p class="kana pop" style="--i:2; width:auto; padding:0 28px; font-family:Arial, sans-serif; font-size:48px">le</p>
+<p class="kana pop" style="--i:3; width:auto; padding:0 28px; font-family:Arial, sans-serif; font-size:48px">shì</p>
+<p class="kana pop" style="--i:4; width:auto; padding:0 28px; font-family:Arial, sans-serif; font-size:48px">yī</p>
+<p class="kana pop" style="--i:5; width:auto; padding:0 28px; font-family:Arial, sans-serif; font-size:48px">de</p>
+<p class="kana pop" style="--i:6; width:auto; padding:0 28px; font-family:Arial, sans-serif; font-size:48px">lǐn</p>
+<p class="kana pop" style="--i:7; width:auto; padding:0 28px; font-family:Arial, sans-serif; font-size:48px">bù</p>
+<p class="kana pop" style="--i:8; width:auto; padding:0 28px; font-family:Arial, sans-serif; font-size:48px">kuà</p>
+</div>
+<p class="txt rise" style="--i:9; margin-top:24px">听的人一直想从里面找词，<b>一个也找不到</b></p>
+<div style="flex:1"></div>
+<div class="col" style="gap:28px">
+<div class="row fragment" style="align-items:center">
+<p class="txt" style="width:1180px">每个音节都合法、又常见（要素一、二）</p>
+<p class="badge b1" style="margin-left:auto">听着顺，像中文</p>
+</div>
+<div class="row fragment" style="align-items:center">
+<p class="txt" style="width:1180px">拼在一起没有意思（要素三）</p>
+<p class="badge b0" style="margin-left:auto">听不懂，不是中文</p>
+</div>
+</div>
+
+</section>
+
+<section id="demo" lang="zh-CN" data-transition="fade">
+<p class="eyebrow">演示</p>
+<h2 class="title">三个要素都满足，就能随意拼出中文动森</h2>
+<div class="row" style="gap:0; align-items:stretch">
+<div class="card grow rise" style="--i:0; padding:24px 32px; gap:8px"><p class="num">1</p><p class="txt"><b>从中文音节表里抽</b></p><p class="small">要素一</p></div>
+<x-connector head="end" style="width:48px; height:0; align-self:center; color:#2F7550; border-width:3px"></x-connector>
+<div class="card grow rise" style="--i:1; padding:24px 32px; gap:8px"><p class="num">2</p><p class="txt"><b>按中文里的频率抽</b></p><p class="small">要素二</p></div>
+<x-connector head="end" style="width:48px; height:0; align-self:center; color:#2F7550; border-width:3px"></x-connector>
+<div class="card grow rise" style="--i:2; padding:24px 32px; gap:8px"><p class="num">3</p><p class="txt"><b>随意拼起来播放</b></p><p class="small">要素三</p></div>
+<x-connector head="end" style="width:48px; height:0; align-self:center; color:#2F7550; border-width:3px"></x-connector>
+<div class="card grow rise" style="--i:3; padding:24px 32px; gap:8px; border:3px dashed #B9B3A2; background:transparent"><p class="num">▶</p><p class="txt"><b>生成一句</b></p><p class="small">演示待做</p></div>
+</div>
+<div style="flex:1"></div>
+<p class="tag rise" style="--i:4; margin-bottom:20px">对照：每次去掉一个要素，听哪里变得不像</p>
+<div class="col" style="gap:24px">
+<div class="row fragment" style="align-items:center">
+<p class="txt" style="width:1180px"><b>去掉要素一</b>：混进带 th、v 的音节</p>
+<p class="badge b0" style="margin-left:auto">不像中文</p>
+</div>
+<div class="row fragment" style="align-items:center">
+<p class="txt" style="width:1180px"><b>去掉组合规则</b>：混进 sklap、gi 这样的拼法</p>
+<p class="badge b0" style="margin-left:auto">不像中文</p>
+</div>
+<div class="row fragment" style="align-items:center">
+<p class="txt" style="width:1180px"><b>去掉频率</b>：所有合法音节按同样的概率抽</p>
+<p class="badge b2" style="margin-left:auto">预计有点怪 · 待听</p>
+</div>
+<div class="row fragment" style="align-items:center">
+<p class="txt" style="width:1180px"><b>去掉要素三</b>：换成一句真话</p>
+<p class="badge b1" style="margin-left:auto">变成能听懂的中文</p>
+</div>
+</div>
+
+</section>
+
+<section id="ac-extra" class="foot" lang="zh-CN" data-transition="fade">
+<p class="eyebrow">动森还做了什么</p>
+<h2 class="title">在这个原理上，动森还调了语速和基频，听起来才像动森</h2>
 <div class="row" style="align-items:stretch">
 <div class="card grow rise" style="--i:1">
-<h3 class="card-h">开心</h3>
-<svg aria-label="开心：音高高、起伏大" width="440" height="150" viewBox="0 0 440 150"><line x1="0" y1="75" x2="440" y2="75" stroke="#B9B3A2" stroke-width="2" stroke-dasharray="6 6"/><path class="draw" style="--i:2" pathLength="100" d="M10 60 C50 0 80 0 110 40 S170 100 200 30 S270 -10 300 45 S380 70 430 10" fill="none" stroke="#2F7550" stroke-width="6" stroke-linecap="round"/></svg>
-<p class="txt">音高<b>高</b> · 起伏<b>大</b> · <b>快</b></p>
+<h3 class="card-h">语速</h3>
+<p class="txt">每个音压得很短，说得飞快</p>
+<p class="txt">听起来就是<b>叽里咕噜</b></p>
 </div>
 <div class="card grow rise" style="--i:2">
-<h3 class="card-h">难过</h3>
-<svg aria-label="难过：音高低、起伏小" width="440" height="150" viewBox="0 0 440 150"><line x1="0" y1="75" x2="440" y2="75" stroke="#B9B3A2" stroke-width="2" stroke-dasharray="6 6"/><path class="draw" style="--i:3" pathLength="100" d="M10 105 C80 98 140 112 220 108 S360 120 430 128" fill="none" stroke="#2F7550" stroke-width="6" stroke-linecap="round"/></svg>
-<p class="txt">音高<b>低</b> · 起伏<b>小</b> · <b>慢</b></p>
-</div>
-<div class="card grow rise" style="--i:3">
-<h3 class="card-h">生气</h3>
-<svg aria-label="生气：音高偏高、短促有力" width="440" height="150" viewBox="0 0 440 150"><line x1="0" y1="75" x2="440" y2="75" stroke="#B9B3A2" stroke-width="2" stroke-dasharray="6 6"/><path class="draw" style="--i:4" pathLength="100" d="M10 50 L60 30 L100 70 L150 25 L190 65 L240 20 L280 60 L330 28 L370 66 L430 40" fill="none" stroke="#A9561A" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/></svg>
-<p class="txt"><b>响</b> · <b>快</b> · 音高通常偏高</p>
+<h3 class="card-h">基频</h3>
+<p class="txt">整体抬高，每个村民的基频不一样</p>
+<p class="txt">听起来像<b>小动物</b>，而且各有各的声音</p>
 </div>
 </div>
 <div style="flex:1"></div>
-<div class="row" style="align-items:center; gap:32px">
-<div class="card rise" style="--i:6; gap:8px; flex:1.2">
-<p class="tag">字听不清，规律还在</p>
-<p class="big">隔着墙听人说话</p>
-<p class="txt">一个字也听不清，是吵架还是说笑，<b>一听就知道</b></p>
+<div class="row rise" style="--i:4; align-items:center; gap:24px">
+<p class="big">三个要素</p><p class="txt">→ 像中文，又不是中文</p>
+<p class="big" style="margin-left:48px">+ 语速、基频</p><p class="txt">→ <span class="mark"><b>像动森</b></span></p>
 </div>
-<p class="big rise" style="--i:8; flex:1">听得出情绪，看韵律；<br><span class="mark">听得懂内容，看字</span></p>
+<div class="row fragment" style="align-items:center; gap:24px; margin-top:40px">
+<p class="badge b2">待实测</p>
+<p class="txt">原声片段每秒几个音，基频在什么范围，和正常说话比高多少</p>
 </div>
-<p class="footer">情绪的声学规律：Juslin &amp; Laukka 2003 综述；把字滤掉仍能认出情绪：Scherer 等的内容遮蔽实验</p>
-
-</section>
-
-<section id="ac-emotion" class="foot" lang="zh-CN" data-transition="fade">
-<p class="eyebrow">特点二 · 动森做了什么</p>
-<h2 class="title">动森的音高，照着情绪的规律变</h2>
-<div class="col" style="gap:44px">
-<div class="row fragment" style="align-items:center">
-<p class="num">1</p><p class="txt" style="width:1180px"><b>开心</b>：整体音高升高</p>
-<p class="badge b2" style="margin-left:auto">合规律</p>
-</div>
-<div class="row fragment" style="align-items:center">
-<p class="num">2</p><p class="txt" style="width:1180px"><b>难过</b>：整体音高降低</p>
-<p class="badge b2" style="margin-left:auto">合规律</p>
-</div>
-<div class="row fragment" style="align-items:center">
-<p class="num">3</p><p class="txt" style="width:1180px"><b>翻文字翻得快</b>：说得更快，音高也更高，听着更急</p>
-<p class="badge b2" style="margin-left:auto">合规律</p>
-</div>
-<div class="row fragment" style="align-items:center">
-<p class="num">4</p><p class="txt" style="width:1180px"><b>生气</b>：整体音高降低，真人生气时音高通常偏高</p>
-<p class="badge b0" style="margin-left:auto">对不上</p>
-</div>
-</div>
-<div style="flex:1"></div>
-<div class="row fragment" style="align-items:center; gap:24px">
-<p class="badge b1">所以</p>
-<p class="txt">字听不懂不要紧：情绪靠的是这些韵律，不靠字</p>
-</div>
-<div class="row fragment" style="align-items:center; gap:24px; margin-top:24px">
-<p class="badge b0">待实测</p>
-<p class="txt">同一村民开心和生气时的平均音高、起伏范围；生气是不是真的变低</p>
-</div>
-<p class="footer">第 1–4 条：Nookipedia「Animalese」词条（粉丝 wiki，没有引用来源）</p>
-
-</section>
-
-<section id="recreate" lang="zh-CN" data-transition="fade">
-<p class="eyebrow">复刻</p>
-<h2 class="title">做一个中文版动物语，两个特点能复现吗</h2>
-<div class="row" style="gap:0; align-items:stretch">
-<div class="card grow rise" style="--i:0; padding:24px 32px; gap:8px"><p class="num">1</p><p class="txt"><b>录音节</b></p><p class="small">中文音节一套，日语假名一套</p></div>
-<x-connector head="end" style="width:48px; height:0; align-self:center; color:#2F7550; border-width:3px"></x-connector>
-<div class="card grow rise" style="--i:1; padding:24px 32px; gap:8px"><p class="num">2</p><p class="txt"><b>文本 → 单位</b></p><p class="small">汉字 → 拼音 → 一字一音节</p></div>
-<x-connector head="end" style="width:48px; height:0; align-self:center; color:#2F7550; border-width:3px"></x-connector>
-<div class="card grow rise" style="--i:2; padding:24px 32px; gap:8px"><p class="num">3</p><p class="txt"><b>压短拼接</b></p><p class="small">每字约 50–75 毫秒</p></div>
-<x-connector head="end" style="width:48px; height:0; align-self:center; color:#2F7550; border-width:3px"></x-connector>
-<div class="card grow rise" style="--i:3; padding:24px 32px; gap:8px"><p class="num">4</p><p class="txt"><b>加音高</b></p><p class="small">升调，再按下面的旋钮调</p></div>
-</div>
-<div style="flex:1"></div>
-<div class="row" style="align-items:stretch">
-<div class="grow col rise" style="--i:5; border-left:8px solid #C9D8C5; padding-left:32px; gap:12px">
-<p class="badge b1" style="align-self:flex-start">特点一的旋钮 · 各做几版盲听</p>
-<p class="txt"><b>音高</b>：按普通话声调走，还是随机抖动（约 ±1 个半音）？</p>
-<p class="txt"><b>音节</b>：中文的、日语的，还是故意违规的（如 skl-）？</p>
-<p class="small">问观众：哪版更像中文？</p>
-</div>
-<div class="grow col rise" style="--i:6; border-left:8px solid #F3D9A0; padding-left:32px; gap:12px">
-<p class="badge b2" style="align-self:flex-start">特点二的旋钮 · 做三种情绪</p>
-<p class="txt"><b>基础音高</b>、<b>起伏范围</b>、<b>语速</b></p>
-<p class="txt">做出开心、难过、生气三版</p>
-<p class="small">问观众：听出的是哪种情绪？</p>
-</div>
-</div>
-<p class="txt rise" style="--i:8; margin-top:64px"><b>底子</b>　开源 Python 版 animalese-generator　<b>分析</b>　Praat 语谱图，和原声并排比</p>
+<p class="footer">每个村民音高不同：Nookipedia「Animalese」词条（粉丝 wiki，没有引用来源）</p>
 
 </section>
 
 <section id="ending" class="dark foot" lang="zh-CN">
 <p class="eyebrow-dk">收尾</p>
-<h2 class="title-dk">最后，用复刻出来的动物语念出标题</h2>
-<div class="chips" style="gap:28px">
-<div class="chipcol pop" style="--i:2"><p class="kana" style="width:136px; height:136px; line-height:136px; font-size:80px">如</p><div class="blip"><div class="bar" style="height:18px"></div><div class="bar" style="height:34px"></div><div class="bar" style="height:22px"></div></div></div>
-<div class="chipcol pop" style="--i:3"><p class="kana" style="width:136px; height:136px; line-height:136px; font-size:80px">何</p><div class="blip"><div class="bar" style="height:30px"></div><div class="bar" style="height:16px"></div><div class="bar" style="height:26px"></div></div></div>
-<div class="chipcol pop" style="--i:4"><p class="kana" style="width:136px; height:136px; line-height:136px; font-size:80px">说</p><div class="blip"><div class="bar" style="height:14px"></div><div class="bar" style="height:30px"></div><div class="bar" style="height:36px"></div></div></div>
-<div class="chipcol pop" style="--i:5"><p class="kana" style="width:136px; height:136px; line-height:136px; font-size:80px">动</p><div class="blip"><div class="bar" style="height:34px"></div><div class="bar" style="height:22px"></div><div class="bar" style="height:14px"></div></div></div>
-<div class="chipcol pop" style="--i:6"><p class="kana" style="width:136px; height:136px; line-height:136px; font-size:80px">森</p><div class="blip"><div class="bar" style="height:20px"></div><div class="bar" style="height:36px"></div><div class="bar" style="height:24px"></div></div></div>
+<h2 class="title-dk">中文动森 = 中文的音位 + 中文的组合与频率 + 随意拼接</h2>
+<div class="row" style="align-items:stretch">
+<div class="card-dk grow rise" style="--i:1; padding:32px"><p class="eyebrow-dk" style="margin:0">像中文</p><p class="txt-dk">要素一、二：音位、组合、频率都对</p></div>
+<div class="card-dk grow rise" style="--i:2; padding:32px"><p class="eyebrow-dk" style="margin:0">不是中文</p><p class="txt-dk">要素三：随意拼接，对不上词</p></div>
+<div class="card-dk grow rise" style="--i:3; padding:32px"><p class="eyebrow-dk" style="margin:0">像动森</p><p class="txt-dk">再调语速和基频</p></div>
 </div>
 <div style="flex:1"></div>
-<div class="row" style="align-items:stretch">
-<div class="card-dk grow rise" style="--i:8; padding:32px"><p class="eyebrow-dk" style="margin:0">像中文</p><p class="txt-dk">音位对，组合也对</p></div>
-<div class="card-dk grow rise" style="--i:9; padding:32px"><p class="eyebrow-dk" style="margin:0">听得出情绪</p><p class="txt-dk">音高、语速按情绪的规律走</p></div>
-<div class="card-dk grow rise" style="--i:10; padding:32px"><p class="eyebrow-dk" style="margin:0">听不懂</p><p class="txt-dk">太快，对不上词</p></div>
+<p class="txt-dk rise" style="--i:5; margin-bottom:24px">最后，用同样的方法念出标题</p>
+<div class="chips" style="gap:28px">
+<div class="chipcol pop" style="--i:6"><p class="kana" style="width:136px; height:136px; line-height:136px; font-size:80px">如</p><div class="blip"><div class="bar" style="height:18px"></div><div class="bar" style="height:34px"></div><div class="bar" style="height:22px"></div></div></div>
+<div class="chipcol pop" style="--i:7"><p class="kana" style="width:136px; height:136px; line-height:136px; font-size:80px">何</p><div class="blip"><div class="bar" style="height:30px"></div><div class="bar" style="height:16px"></div><div class="bar" style="height:26px"></div></div></div>
+<div class="chipcol pop" style="--i:8"><p class="kana" style="width:136px; height:136px; line-height:136px; font-size:80px">说</p><div class="blip"><div class="bar" style="height:14px"></div><div class="bar" style="height:30px"></div><div class="bar" style="height:36px"></div></div></div>
+<div class="chipcol pop" style="--i:9"><p class="kana" style="width:136px; height:136px; line-height:136px; font-size:80px">动</p><div class="blip"><div class="bar" style="height:34px"></div><div class="bar" style="height:22px"></div><div class="bar" style="height:14px"></div></div></div>
+<div class="chipcol pop" style="--i:10"><p class="kana" style="width:136px; height:136px; line-height:136px; font-size:80px">森</p><div class="blip"><div class="bar" style="height:20px"></div><div class="bar" style="height:36px"></div><div class="bar" style="height:24px"></div></div></div>
 </div>
-<p class="footer-dk">资料：Nookipedia「Animalese」词条；机核 Fatty书生（2020）；开源复刻 animalese-generator（Python）、animalese.js、animalese（Rust）</p>
+<p class="footer-dk">资料：Nookipedia「Animalese」词条；开源复刻 animalese-generator（Python）、animalese.js、animalese（Rust）</p>
 
 </section>
 
@@ -327,7 +388,8 @@ section.foot { padding: 128px 128px 160px; }
 const S=[...document.querySelectorAll('#stage > section')], stage=document.getElementById('stage');
 let i=0;
 const place=()=>{const k=Math.min(innerWidth/1920,innerHeight/1080);stage.style.left=(innerWidth-1920*k)/2+'px';stage.style.top=(innerHeight-1080*k)/2+'px';stage.style.transform=`scale(${k})`;};
-const show=(n,allFrags)=>{i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>s.classList.toggle('on',j===i));
+const stopClips=()=>document.querySelectorAll('video.clip').forEach(v=>{v.pause();v.currentTime=0;});
+const show=(n,allFrags)=>{if(n!==i)stopClips();i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>s.classList.toggle('on',j===i));
   S[i].querySelectorAll('.fragment').forEach(f=>f.classList.toggle('visible',!!allFrags));
   document.getElementById('count').textContent=`${i+1} / ${S.length}`;history.replaceState(null,'','#'+(i+1));};
 const next=()=>{const f=S[i].querySelector('.fragment:not(.visible)');if(f)f.classList.add('visible');else if(i<S.length-1)show(i+1);};
@@ -336,6 +398,8 @@ addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown','PageDown',' ','Ente
 stage.addEventListener('click',e=>{(e.clientX<innerWidth/4?prev:next)();});
 document.getElementById('next').onclick=next;document.getElementById('prev').onclick=prev;
 addEventListener('resize',place);place();
+// A click on the video plays or pauses it, never turns the slide; once it plays, hand focus back so arrow keys and clickers keep working.
+document.querySelectorAll('video.clip').forEach(v=>{v.addEventListener('click',e=>e.stopPropagation());v.addEventListener('play',()=>v.blur());});
 show((parseInt(location.hash.slice(1))||1)-1);
 </script>
 </body>
